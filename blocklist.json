@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T06:13:20.159Z",
- "count": 463,
+ "updated": "2026-12-10T06:13:41.144Z",
+ "count": 468,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -618,6 +618,11 @@
    "c": "Easy Beach",
    "t": 1796878187501
   },
+  "10699057921": {
+   "n": "[🍁] WikiRace!",
+   "c": "WikiRace! Club",
+   "t": 1796883205306
+  },
   "10717199977": {
    "n": "100 Days on Chunk ",
    "c": "Freshly Cooked Games",
@@ -647,6 +652,11 @@
    "n": "Z : ZHD  🎄 ",
    "c": "ZHD Entertainment",
    "t": 1796882737041
+  },
+  "10751153610": {
+   "n": "Larp Shopping🎄 🛍️",
+   "c": "LARP COMMUNITYs",
+   "t": 1796883208822
   },
   "10756011174": {
    "n": "[❄] Search For The Needle",
@@ -728,6 +738,11 @@
    "c": "STRAY FRAME",
    "t": 1796877385979
   },
+  "10765309568": {
+   "n": "[🎤] Mimic Battle 🤣",
+   "c": "x_Syke",
+   "t": 1796883210172
+  },
   "10765444160": {
    "n": "[❄️UPD] Breach the Bastion: Spire Deck Builder",
    "c": "Cheesy Games Studios OriginalsTM",
@@ -783,6 +798,11 @@
    "c": "Prince Creations",
    "t": 1796877764012
   },
+  "10766492127": {
+   "n": "Glitch Avatars 2",
+   "c": "Animated Apparel Studios",
+   "t": 1796883215643
+  },
   "10766671102": {
    "n": "[UPD] My Zombie Zoo",
    "c": "Hungry Brain",
@@ -792,6 +812,11 @@
    "n": "Piano Rhythm Tiles",
    "c": "Music Tiles",
    "t": 1796877864624
+  },
+  "10766954651": {
+   "n": "Игра в Слова [🇷🇺]",
+   "c": "WaikickDev",
+   "t": 1796883216961
   },
   "10766957927": {
    "n": "[❄️] +1 Gun Forge",
