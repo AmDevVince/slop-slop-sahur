@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T04:35:45.955Z",
- "count": 147,
+ "updated": "2026-12-10T04:37:31.682Z",
+ "count": 180,
  "games": {
   "61497045": {
    "n": "Rival Realms",
@@ -17,6 +17,11 @@
    "n": "The Backrooms With Guns",
    "c": "Floridoit",
    "t": 1796876750312
+  },
+  "4170977322": {
+   "n": "IQ Test 🧠",
+   "c": "Cranky Games",
+   "t": 1796877383246
   },
   "5129563181": {
    "n": "Colony",
@@ -43,6 +48,11 @@
    "c": "Yamato Studios x Foxique",
    "t": 1796877120995
   },
+  "7546582051": {
+   "n": "[🎁 ADVENT] Dungeon Heroes ",
+   "c": "Dungeon Heroes | Twin Atlas",
+   "t": 1796877360963
+  },
   "7726043256": {
    "n": "[2X] Last Run",
    "c": "Tall Games",
@@ -58,15 +68,40 @@
    "c": "Definitely Not Brainrot Games",
    "t": 1796877143839
   },
+  "8238863102": {
+   "n": "Tower of Zombies 🧟 ",
+   "c": "Undead Dev.",
+   "t": 1796877390397
+  },
+  "8498377151": {
+   "n": "[DEADLY] Voxel Gun",
+   "c": "Voxel Gun",
+   "t": 1796877430688
+  },
   "8596938601": {
    "n": "Champions: Summon Your Team",
    "c": "Champions Official Group",
    "t": 1796877176915
   },
+  "8776018564": {
+   "n": "24 Hours Overnight",
+   "c": "A-1 Productions",
+   "t": 1796877380449
+  },
   "9135643852": {
    "n": "One Stroke Puzzle  | Swipe & Think!",
    "c": "EvoGameStudio",
    "t": 1796877179842
+  },
+  "9280810829": {
+   "n": "Loot Up!",
+   "c": "Humbling Games",
+   "t": 1796877367258
+  },
+  "9332847079": {
+   "n": "Kittens [2 PLAYER OBBY]",
+   "c": "(unknown)",
+   "t": 1796877384292
   },
   "9348272796": {
    "n": "[UPDATE] Survive Zombie Arena",
@@ -123,6 +158,11 @@
    "c": "Summon Heroes | Twin Atlas",
    "t": 1796877252664
   },
+  "9818549231": {
+   "n": "Low To High Cortisol Obby",
+   "c": "(unknown)",
+   "t": 1796877408722
+  },
   "9900286623": {
    "n": "[🎃]Hold the Door: Zombie Defense",
    "c": "(unknown)",
@@ -158,6 +198,11 @@
    "c": "One Billion Six Seven",
    "t": 1796877323264
   },
+  "10134375742": {
+   "n": "Battle Pet 💥",
+   "c": "Tomato2",
+   "t": 1796877428836
+  },
   "10138977250": {
    "n": "Become a Billionaire 💸",
    "c": "0 Visits Games",
@@ -167,6 +212,11 @@
    "n": "Dead Rails OLD [Alpha]",
    "c": "Dead Rails OLD By Muriloshot",
    "t": 1796876759221
+  },
+  "10259316976": {
+   "n": "Anime Girl Tycoon",
+   "c": "20XX Studio",
+   "t": 1796877431449
   },
   "10263732883": {
    "n": "Tycoon But One Dropper 2",
@@ -217,6 +267,16 @@
    "n": "Huss Rooms | [Locust]",
    "c": "Survive Clark Community",
    "t": 1796876694582
+  },
+  "10628006421": {
+   "n": "[🧠] Catdoku",
+   "c": "Chiidoku",
+   "t": 1796877407541
+  },
+  "10717199977": {
+   "n": "100 Days on Chunk ",
+   "c": "Freshly Cooked Games",
+   "t": 1796877433703
   },
   "10743048214": {
    "n": "FNaF World Multiplayer",
@@ -293,6 +353,11 @@
    "c": "Rhine่",
    "t": 1796876782859
   },
+  "10765167636": {
+   "n": "2 Player Raid Tycoon",
+   "c": "STRAY FRAME",
+   "t": 1796877385979
+  },
   "10765444160": {
    "n": "[❄️UPD] Breach the Bastion: Spire Deck Builder",
    "c": "Cheesy Games Studios OriginalsTM",
@@ -302,6 +367,11 @@
    "n": "State Connect [MOON🌑]",
    "c": "WE Interactive",
    "t": 1796877192627
+  },
+  "10765526558": {
+   "n": "[150+ GAMES] 1v1 Minigame Duel",
+   "c": "Lunasol Games",
+   "t": 1796877393211
   },
   "10765572238": {
    "n": "💅 Baddie Bounces ",
@@ -313,15 +383,30 @@
    "c": "• DELTA •",
    "t": 1796876795107
   },
+  "10765718479": {
+   "n": "Build a Car to Go Far",
+   "c": "Runworks",
+   "t": 1796877394870
+  },
   "10765950109": {
    "n": "Steal A Baddie Egg!",
    "c": "Dropout Interactive",
    "t": 1796877012236
   },
+  "10766016948": {
+   "n": "Unscrew It! 3D Bolt Puzzle",
+   "c": "AurumDust",
+   "t": 1796877419217
+  },
   "10766181632": {
    "n": "⛏️ Delve [UPD]",
    "c": "Treasure Goblin",
    "t": 1796876801045
+  },
+  "10766671102": {
+   "n": "[UPD] My Zombie Zoo",
+   "c": "Hungry Brain",
+   "t": 1796877423652
   },
   "10766957927": {
    "n": "[❄️] +1 Gun Forge",
@@ -363,10 +448,20 @@
    "c": "Cinnamon Cars",
    "t": 1796877265529
   },
+  "10768534108": {
+   "n": "[🎄] Snake 🐍",
+   "c": "Conquer The Land",
+   "t": 1796877373199
+  },
   "10768565603": {
    "n": "Get Your Driver's License!",
    "c": "Time Will Pass",
    "t": 1796877280812
+  },
+  "10768585514": {
+   "n": "Pixel Zombie Arena🧟",
+   "c": "OMG - One More Games",
+   "t": 1796877415723
   },
   "10768652372": {
    "n": "[🔔XMAS] GloryBound ",
@@ -413,6 +508,11 @@
    "c": "Bloxiom",
    "t": 1796876867560
   },
+  "10770009005": {
+   "n": "CATch a CAT! 😸",
+   "c": "Cat a Catch",
+   "t": 1796877386719
+  },
   "10770116541": {
    "n": "Left 4 Death",
    "c": "cyph studio",
@@ -458,10 +558,20 @@
    "c": "#CCU",
    "t": 1796876892022
   },
+  "10771327607": {
+   "n": "[🎄] Punch Out Of Prison",
+   "c": "zenixiope",
+   "t": 1796877374032
+  },
   "10771509918": {
    "n": "[📅ADVENT] Egg Farm Simulator [MODDED]",
    "c": "EFSR",
    "t": 1796876894795
+  },
+  "10772119043": {
+   "n": "Zero Line [FPV DRONE KAMIKAZE]",
+   "c": "Pushpin Gaming",
+   "t": 1796877382374
   },
   "10772211900": {
    "n": "[🌱] Potato Empire 🥔",
@@ -482,6 +592,16 @@
    "n": "[🌍W5] +1 Jutsu Evolution",
    "c": "Jutsu Master",
    "t": 1796877292125
+  },
+  "10772975459": {
+   "n": "SMASH FUN!",
+   "c": "InfernoDrive Studios",
+   "t": 1796877385288
+  },
+  "10773001670": {
+   "n": "[RANKED] Towers of Fortune",
+   "c": "900 Pixels",
+   "t": 1796877438716
   },
   "10773059991": {
    "n": "Clean The Bugs 🐜",
@@ -512,6 +632,11 @@
    "n": "[🎁] evil crawling things",
    "c": ":WaitForCat()",
    "t": 1796876950842
+  },
+  "10773229738": {
+   "n": "[❄️] Basketball Duels",
+   "c": "The Roblox Basketball Association.",
+   "t": 1796877400579
   },
   "10773259496": {
    "n": "[⭐UPD] Survive a Psycho",
@@ -573,10 +698,20 @@
    "c": "6 or 7 figures",
    "t": 1796877319791
   },
+  "10774223573": {
+   "n": "[👑MONARCH👑] +1 Leviathan Evolution",
+   "c": "30 dollar games",
+   "t": 1796877420735
+  },
   "10774254581": {
    "n": "[🚇] Find The Anomaly",
    "c": "Rick X Coda",
    "t": 1796876970664
+  },
+  "10774350271": {
+   "n": "INFINITE MINESWEEPER",
+   "c": "INFINITE MINESWEEPER",
+   "t": 1796877401454
   },
   "10774390879": {
    "n": "[⚔️] Roll Knights to Fight",
@@ -587,6 +722,21 @@
    "n": "[🧟] OUTBREAK",
    "c": "so realistic",
    "t": 1796876976880
+  },
+  "10774533985": {
+   "n": " AEGIS",
+   "c": "BURN39",
+   "t": 1796877371873
+  },
+  "10774640812": {
+   "n": "[WORLD 2!] Fart Together",
+   "c": "GamesMrkt",
+   "t": 1796877402501
+  },
+  "10774657974": {
+   "n": "Name Them All",
+   "c": "Word Play",
+   "t": 1796877394135
   },
   "10774725421": {
    "n": "🌎 In This World",
@@ -633,6 +783,11 @@
    "c": "BlumenStudio",
    "t": 1796877004968
   },
+  "10775429387": {
+   "n": "Throw Food for Chiikawas",
+   "c": "Chiikawa Unofficial",
+   "t": 1796877421829
+  },
   "10775482447": {
    "n": "Mahjong With Friends [🎄SEASON 2] ",
    "c": "Blue Octopus Team",
@@ -652,6 +807,11 @@
    "n": "Checkmate! [Chess]",
    "c": "Best Games Only",
    "t": 1796877019738
+  },
+  "10776044463": {
+   "n": "Launch yourself for Animals",
+   "c": "Lucky Critters",
+   "t": 1796877434461
   },
   "10776356450": {
    "n": "🎄 Steal a Furry!",
@@ -717,6 +877,11 @@
    "n": "Jupiter Incident: 2011",
    "c": "Motor64D Games",
    "t": 1796877054314
+  },
+  "10779676369": {
+   "n": "Apex Ocean [🦈 SHARKS]",
+   "c": "Unruly Interactive",
+   "t": 1796877439645
   },
   "10779943427": {
    "n": "Collect the Cargo ",
