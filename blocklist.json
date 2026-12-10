@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T05:47:31.740Z",
- "count": 362,
+ "updated": "2026-12-10T05:47:51.107Z",
+ "count": 365,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -1763,6 +1763,11 @@
    "c": "Altfosholawd",
    "t": 1796880214905
   },
+  "10782611818": {
+   "n": "[🍌] Evolve a Monkey ",
+   "c": "Primates Studio Apartment",
+   "t": 1796881659685
+  },
   "10782645497": {
    "n": "Draw Your War Machine!",
    "c": "SketchLab",
@@ -1787,6 +1792,16 @@
    "n": "Aura Clicker ",
    "c": "ViralGamesDev",
    "t": 1796878226137
+  },
+  "10782969364": {
+   "n": "Throw seed into space",
+   "c": "1%.Algorithm",
+   "t": 1796881661344
+  },
+  "10783020454": {
+   "n": "Cast Spells For Animals",
+   "c": "Meshis",
+   "t": 1796881663258
   },
   "10783020566": {
    "n": "Chop Trees For Dinosaurs",
