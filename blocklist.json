@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T05:42:07.533Z",
- "count": 349,
+ "updated": "2026-12-10T05:42:30.569Z",
+ "count": 355,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -1398,6 +1398,11 @@
    "c": "ShiroVerse",
    "t": 1796877040726
   },
+  "10777274334": {
+   "n": "🎄 Sell Before Dark [HORROR]",
+   "c": "Echoform",
+   "t": 1796881335099
+  },
   "10777301850": {
    "n": "[❄️] Roll a Username",
    "c": "wwwtalon",
@@ -1513,10 +1518,25 @@
    "c": "AzMane123",
    "t": 1796880800177
   },
+  "10779648201": {
+   "n": "Battlestation: Room Planner",
+   "c": "familyguylovers",
+   "t": 1796881337623
+  },
   "10779676369": {
    "n": "Apex Ocean [🦈 SHARKS]",
    "c": "Unruly Interactive",
    "t": 1796877439645
+  },
+  "10779683260": {
+   "n": "Destroy All The Snow",
+   "c": "67CCU Games",
+   "t": 1796881339066
+  },
+  "10779940613": {
+   "n": "Monster Lane",
+   "c": "coolkiddiamonds",
+   "t": 1796881340236
   },
   "10779943427": {
    "n": "Collect the Cargo ",
@@ -1577,6 +1597,11 @@
    "n": "THROW ROCKETS for PLANETS!",
    "c": "Milky Way Games!",
    "t": 1796881295460
+  },
+  "10781035506": {
+   "n": "Hit a Home Run for Cards",
+   "c": "FOOTBALLBOYDABOSS",
+   "t": 1796881341157
   },
   "10781040880": {
    "n": "Gochees",
@@ -1642,6 +1667,11 @@
    "n": "Punch for Secret Animals",
    "c": "BLOIS STUDIO",
    "t": 1796877068995
+  },
+  "10781919934": {
+   "n": "(voxel) PET RNG [buggy on mobile]",
+   "c": "4519girl",
+   "t": 1796881343321
   },
   "10781939617": {
    "n": "Headbutt the Tree for Animals",
