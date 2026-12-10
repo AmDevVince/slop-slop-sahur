@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T04:28:46.820Z",
- "count": 48,
+ "updated": "2026-12-10T04:31:04.194Z",
+ "count": 82,
  "games": {
   "653118530": {
    "n": "Zombie Stories",
@@ -118,6 +118,11 @@
    "c": "Dojo Empire",
    "t": 1796876779893
   },
+  "10764774187": {
+   "n": "Sell Dirt",
+   "c": "jagware",
+   "t": 1796877026001
+  },
   "10764797850": {
    "n": "[NEW] MUSOR DROP",
    "c": "Rhine่",
@@ -132,6 +137,11 @@
    "n": "THE CONE ",
    "c": "• DELTA •",
    "t": 1796876795107
+  },
+  "10765950109": {
+   "n": "Steal A Baddie Egg!",
+   "c": "Dropout Interactive",
+   "t": 1796877012236
   },
   "10766181632": {
    "n": "⛏️ Delve [UPD]",
@@ -242,6 +252,166 @@
    "n": "Dangerous Roads Car Driving🚗",
    "c": "Marvin's Cars",
    "t": 1796876916290
+  },
+  "10773059991": {
+   "n": "Clean The Bugs 🐜",
+   "c": "Retro Library",
+   "t": 1796876967064
+  },
+  "10773064731": {
+   "n": "[🎄] South Block Tower Defense",
+   "c": "Meli Gaming",
+   "t": 1796876957876
+  },
+  "10773150670": {
+   "n": "Realistic Hunting",
+   "c": "It's the Principle",
+   "t": 1796876961517
+  },
+  "10773167150": {
+   "n": "[🎁] evil crawling things",
+   "c": ":WaitForCat()",
+   "t": 1796876950842
+  },
+  "10773259496": {
+   "n": "[⭐UPD] Survive a Psycho",
+   "c": "riding the edge",
+   "t": 1796876992623
+  },
+  "10773311103": {
+   "n": "[📝] Cheat During The Test",
+   "c": "Dream Up Studios",
+   "t": 1796876952086
+  },
+  "10773416193": {
+   "n": "Voxel Wars",
+   "c": "Voxel Front",
+   "t": 1796876955482
+  },
+  "10773616048": {
+   "n": "Throw Food For Baddies",
+   "c": "Collect Rare Baddies",
+   "t": 1796876964911
+  },
+  "10773908300": {
+   "n": "[⛳] Golf For Animals",
+   "c": "funcflow",
+   "t": 1796876972847
+  },
+  "10774254581": {
+   "n": "[🚇] Find The Anomaly",
+   "c": "Rick X Coda",
+   "t": 1796876970664
+  },
+  "10774393358": {
+   "n": "[🧟] OUTBREAK",
+   "c": "so realistic",
+   "t": 1796876976880
+  },
+  "10774753641": {
+   "n": "Silent Killer Simulator",
+   "c": "RomeX Labs",
+   "t": 1796876985653
+  },
+  "10774761774": {
+   "n": "Relaxing Nature Obby",
+   "c": "ASMR Jumps",
+   "t": 1796876984386
+  },
+  "10774810800": {
+   "n": "Realistic Ragdoll MMA 🥊",
+   "c": "Ultimate Champion",
+   "t": 1796876990455
+  },
+  "10774954920": {
+   "n": "Horror Stories [The Hob]",
+   "c": "TheBlackout Group",
+   "t": 1796876993892
+  },
+  "10775003394": {
+   "n": "[BETA!] Bed Brawl  🛌",
+   "c": "Starium Games",
+   "t": 1796876995140
+  },
+  "10775156077": {
+   "n": "Fast Rob [New Update]",
+   "c": "zorogan666",
+   "t": 1796876996726
+  },
+  "10775160561": {
+   "n": "My Little Pony Card Opening",
+   "c": "Pony Card Club",
+   "t": 1796877000398
+  },
+  "10775371200": {
+   "n": "Shoot Poop for Monsters",
+   "c": "BlumenStudio",
+   "t": 1796877004968
+  },
+  "10775482447": {
+   "n": "Mahjong With Friends [🎄SEASON 2] ",
+   "c": "Blue Octopus Team",
+   "t": 1796877007594
+  },
+  "10775514530": {
+   "n": "Chess Battle",
+   "c": "Forced En Passant",
+   "t": 1796877010907
+  },
+  "10775817418": {
+   "n": "FIGHT 999999 NOOBS",
+   "c": "BluePrintCreative",
+   "t": 1796877021081
+  },
+  "10775983011": {
+   "n": "Checkmate! [Chess]",
+   "c": "Best Games Only",
+   "t": 1796877019738
+  },
+  "10776505075": {
+   "n": "Build an AI",
+   "c": "dog go brrrrr",
+   "t": 1796877028213
+  },
+  "10776574667": {
+   "n": "Hammer Million Nails 🔩",
+   "c": "Milion Eksera",
+   "t": 1796877032644
+  },
+  "10777088942": {
+   "n": "[UPD] Pixel Heroes",
+   "c": "BITSTORMGAMES",
+   "t": 1796877038613
+  },
+  "10777186015": {
+   "n": "Block PVP",
+   "c": "ShiroVerse",
+   "t": 1796877040726
+  },
+  "10777375774": {
+   "n": "[🪱] Worm Evolution",
+   "c": "Studio Chill",
+   "t": 1796877043255
+  },
+  "10777397124": {
+   "n": "[NORTH POLE🎅] Dig the Desert!",
+   "c": "1999Studios",
+   "t": 1796877051929
+  },
+  "10777472158": {
+   "n": "Plant grass on Mars",
+   "c": "giant_chungo",
+   "t": 1796877047950
+  },
+  "10777546554": {
+   "n": "[SEASON 1] Killstreak FFA",
+   "c": "MoonriseStudio",
+   "t": 1796877049560
+  },
+  "10778750266": {
+   "n": "Jupiter Incident: 2011",
+   "c": "Motor64D Games",
+   "t": 1796877054314
   }
  }
 }
