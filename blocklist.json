@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T04:23:56.686Z",
- "count": 74,
+ "updated": "2026-12-10T04:24:16.474Z",
+ "count": 76,
  "games": {
   "16680835": {
    "n": "Notoriety: A PAYDAY® Experience",
@@ -372,6 +372,16 @@
    "n": "[VS TABI] Friday Night Partying",
    "c": "FNP Dev Team",
    "t": 1796876627780
+  },
+  "10307476380": {
+   "n": "Nexus Duels | FPS ",
+   "c": "Goldenridge Games",
+   "t": 1796876637718
+  },
+  "10428418645": {
+   "n": "[🗡️MAJOR UPDATE] TRENCH: DECAY",
+   "c": "studio rook.",
+   "t": 1796876646754
   }
  }
 }
