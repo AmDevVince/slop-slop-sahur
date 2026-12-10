@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T06:08:03.120Z",
- "count": 427,
+ "updated": "2026-12-10T06:08:18.325Z",
+ "count": 430,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -858,6 +858,11 @@
    "c": "Sorting Studios!",
    "t": 1796877283971
   },
+  "10769464406": {
+   "n": "Deliver Packages! 📦 ",
+   "c": "Deliver Packages HQ",
+   "t": 1796882890277
+  },
   "10769630190": {
    "n": "Create Swords!",
    "c": "ADEM Games",
@@ -932,6 +937,11 @@
    "n": "地牢探险游戏 (DUNGEON GAME)",
    "c": "qDevVince",
    "t": 1796876876602
+  },
+  "10770228857": {
+   "n": "[⚡] Steal a Superpower!",
+   "c": "11 R$ Productions",
+   "t": 1796882892793
   },
   "10770324613": {
    "n": "[🦃] Merge and Mine!",
@@ -1172,6 +1182,11 @@
    "n": "Brick a House",
    "c": "Nicow Community",
    "t": 1796880428169
+  },
+  "10773149360": {
+   "n": "Half Punch",
+   "c": "The Big G Studio",
+   "t": 1796882893832
   },
   "10773150670": {
    "n": "Realistic Hunting",
