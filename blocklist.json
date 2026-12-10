@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T05:22:14.101Z",
- "count": 291,
+ "updated": "2026-12-10T05:23:41.243Z",
+ "count": 299,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -983,6 +983,11 @@
    "c": "Voxel Front",
    "t": 1796876955482
   },
+  "10773420744": {
+   "n": "Hubris: Roguelike",
+   "c": "EvsFTW",
+   "t": 1796880198848
+  },
   "10773446249": {
    "n": "[❄️WINTER] TOO MANY ZOMBIES!",
    "c": "TheDapperBara",
@@ -1173,6 +1178,11 @@
    "c": "Rendroide Games",
    "t": 1796877742030
   },
+  "10775276711": {
+   "n": "Grounder [BETA]",
+   "c": "longjon808",
+   "t": 1796880202125
+  },
   "10775364245": {
    "n": "PastTanki [X2 exp]",
    "c": "murmakcik",
@@ -1328,6 +1338,16 @@
    "c": "monuturus0607",
    "t": 1796880043623
   },
+  "10778635651": {
+   "n": "The Tide Brings Them",
+   "c": "Saltglass Games Official",
+   "t": 1796880203929
+  },
+  "10778663791": {
+   "n": "[NEW] Mission Jupiter",
+   "c": "A_M games",
+   "t": 1796880205608
+  },
   "10778750266": {
    "n": "Jupiter Incident: 2011",
    "c": "Motor64D Games",
@@ -1368,6 +1388,11 @@
    "c": "Flick them all",
    "t": 1796880046727
   },
+  "10780737382": {
+   "n": "Drop an Egg into Abyss",
+   "c": "Cope Time Studio",
+   "t": 1796880206909
+  },
   "10780780747": {
    "n": "🧊 Block Bridge",
    "c": "Bridge Block Game",
@@ -1382,6 +1407,11 @@
    "n": "Cheat at Chess!",
    "c": "Everest Studios.",
    "t": 1796879866668
+  },
+  "10781557957": {
+   "n": "[🏦 FIRMS] TradingBlox: $100 to Millionaire",
+   "c": "Meteorgamer44",
+   "t": 1796880211339
   },
   "10781569359": {
    "n": "Build a Sanctuary",
@@ -1427,6 +1457,16 @@
    "n": "HUSS Village",
    "c": "Orbito Studio",
    "t": 1796880075780
+  },
+  "10782596806": {
+   "n": "Puck Showdown 🏒",
+   "c": "Altfosholawd",
+   "t": 1796880214905
+  },
+  "10782645497": {
+   "n": "Draw Your War Machine!",
+   "c": "SketchLab",
+   "t": 1796880216849
   },
   "10782872995": {
    "n": "[BETA] Run a Junkshop",
