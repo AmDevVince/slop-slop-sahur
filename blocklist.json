@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T04:39:37.683Z",
- "count": 207,
+ "updated": "2026-12-10T04:43:13.242Z",
+ "count": 228,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -32,6 +32,11 @@
    "n": "IQ Test 🧠",
    "c": "Cranky Games",
    "t": 1796877383246
+  },
+  "4983034985": {
+   "n": "Conquer The World WW2 [⚓Navy ]",
+   "c": "Marian_Dev",
+   "t": 1796877762998
   },
   "5129563181": {
    "n": "Colony",
@@ -88,6 +93,11 @@
    "c": "Voxel Gun",
    "t": 1796877430688
   },
+  "8520148363": {
+   "n": "💥 Tank Game! [3.1]",
+   "c": "7x3",
+   "t": 1796877765288
+  },
   "8596938601": {
    "n": "Champions: Summon Your Team",
    "c": "Champions Official Group",
@@ -107,6 +117,11 @@
    "n": "One Stroke Puzzle  | Swipe & Think!",
    "c": "EvoGameStudio",
    "t": 1796877179842
+  },
+  "9141743926": {
+   "n": "[NOW] Catch a Monster",
+   "c": "LDS II",
+   "t": 1796877746369
   },
   "9280810829": {
    "n": "Loot Up!",
@@ -137,6 +152,11 @@
    "n": "Highway of the Dead",
    "c": "(unknown)",
    "t": 1796877203071
+  },
+  "9580540076": {
+   "n": "[CO-OP] Stop The Brainrots!",
+   "c": "(unknown)",
+   "t": 1796877780511
   },
   "9584852943": {
    "n": "+1 Speed Keyboard Escape | Candy & Chocolate",
@@ -258,6 +278,11 @@
    "c": "Game Chefs",
    "t": 1796876776116
   },
+  "10387792254": {
+   "n": "Screw 3D: Take Apart",
+   "c": "AurumDust",
+   "t": 1796877777717
+  },
   "10391036163": {
    "n": "Anomaly Detected",
    "c": "BanuTheCat",
@@ -277,6 +302,11 @@
    "n": "Build a Gun Army",
    "c": "Weapon Williamson",
    "t": 1796877260669
+  },
+  "10526463655": {
+   "n": "8 Ball Duels",
+   "c": "Pool Duels",
+   "t": 1796877754043
   },
   "10526853622": {
    "n": "Deep Fishing🎣",
@@ -448,6 +478,11 @@
    "c": "Treasure Goblin",
    "t": 1796876801045
   },
+  "10766364164": {
+   "n": "Is It Verity?",
+   "c": "Prince Creations",
+   "t": 1796877764012
+  },
   "10766671102": {
    "n": "[UPD] My Zombie Zoo",
    "c": "Hungry Brain",
@@ -518,6 +553,11 @@
    "c": "Cinnamon Cars",
    "t": 1796877265529
   },
+  "10768498581": {
+   "n": "Tribes 3v3",
+   "c": "Snick Co.",
+   "t": 1796877783274
+  },
   "10768534108": {
    "n": "[🎄] Snake 🐍",
    "c": "Conquer The Land",
@@ -537,6 +577,11 @@
    "n": "[🔔XMAS] GloryBound ",
    "c": "GloryBound Community",
    "t": 1796876836065
+  },
+  "10768671653": {
+   "n": "[🎅UPD] Starlane: Space Trading Simulator",
+   "c": "Cacus Creations",
+   "t": 1796877736297
   },
   "10768889694": {
    "n": " [🚂 UPD] Turret Barrage Defense",
@@ -598,6 +643,11 @@
    "c": "Cat a Catch",
    "t": 1796877386719
   },
+  "10770063377": {
+   "n": "Guess The Anime [🤓PRO SERVERS + CONTENT] ",
+   "c": "Reign: Reboot",
+   "t": 1796877778774
+  },
   "10770116541": {
    "n": "Left 4 Death",
    "c": "cyph studio",
@@ -633,6 +683,11 @@
    "c": "Gray Games Official",
    "t": 1796877256279
   },
+  "10771015863": {
+   "n": "Bro Vs Bro [1-8 Players]🎄",
+   "c": "Busterbrown17",
+   "t": 1796877766093
+  },
   "10771159260": {
    "n": "[🎄] Dig Deep ⛏️ [UNLIMITED]",
    "c": "Hypr Games",
@@ -657,6 +712,11 @@
    "n": "[📅ADVENT] Egg Farm Simulator [MODDED]",
    "c": "EFSR",
    "t": 1796876894795
+  },
+  "10771812063": {
+   "n": "[UPDATE 5! 🎁] Gacha Pack RNG",
+   "c": "WE LOVE RNG!",
+   "t": 1796877741311
   },
   "10772119043": {
    "n": "Zero Line [FPV DRONE KAMIKAZE]",
@@ -738,6 +798,11 @@
    "c": "riding the edge",
    "t": 1796876992623
   },
+  "10773277140": {
+   "n": "Chess Duels",
+   "c": "Chess Duels Group",
+   "t": 1796877777027
+  },
   "10773311103": {
    "n": "[📝] Cheat During The Test",
    "c": "Dream Up Studios",
@@ -752,6 +817,11 @@
    "n": "[🐜] Ant Evolution",
    "c": "tiny ants to big ants",
    "t": 1796877274554
+  },
+  "10773502882": {
+   "n": "[W7] Ride a Bike Downhill!",
+   "c": "Wooosh!",
+   "t": 1796877739879
   },
   "10773582045": {
    "n": "(Isle 3!) CUPHEAD Fight!",
@@ -787,6 +857,11 @@
    "n": "RoChess!",
    "c": "1 Elo Chess",
    "t": 1796877189816
+  },
+  "10773908096": {
+   "n": "[UPD] Illegal Chess",
+   "c": "friuts den",
+   "t": 1796877758680
   },
   "10773908300": {
    "n": "[⛳] Golf For Animals",
@@ -828,6 +903,11 @@
    "c": "BURN39",
    "t": 1796877371873
   },
+  "10774639404": {
+   "n": "Pixel Z [GOGETA ULTRA]",
+   "c": "That One Fighting Game",
+   "t": 1796877754914
+  },
   "10774640812": {
    "n": "[WORLD 2!] Fart Together",
    "c": "GamesMrkt",
@@ -858,6 +938,11 @@
    "c": "Ultimate Champion",
    "t": 1796876990455
   },
+  "10774948213": {
+   "n": "🧟 [🎄EVENT] Zombie Castle Defense",
+   "c": "Grows Offline Studios",
+   "t": 1796877771173
+  },
   "10774954920": {
    "n": "Horror Stories [The Hob]",
    "c": "TheBlackout Group",
@@ -878,6 +963,16 @@
    "c": "Pony Card Club",
    "t": 1796877000398
   },
+  "10775161240": {
+   "n": "[🕸️] ANIMEMON",
+   "c": "Rendroide Games",
+   "t": 1796877742030
+  },
+  "10775364245": {
+   "n": "PastTanki [X2 exp]",
+   "c": "murmakcik",
+   "t": 1796877784923
+  },
   "10775371200": {
    "n": "Shoot Poop for Monsters",
    "c": "BlumenStudio",
@@ -897,6 +992,11 @@
    "n": "Chess Battle",
    "c": "Forced En Passant",
    "t": 1796877010907
+  },
+  "10775571098": {
+   "n": "[❄️XMAS] Operation Zombie Outbreak",
+   "c": "Blacklight: Zombie Outbreak",
+   "t": 1796877779558
   },
   "10775599302": {
    "n": "Draw Your Cart!",
@@ -997,6 +1097,11 @@
    "n": "+1 Sandevistan speedster",
    "c": "Real devs IRL",
    "t": 1796877127472
+  },
+  "10778164945": {
+   "n": "[❄️] Survive 1 Million Ragdolls",
+   "c": "Studio 812",
+   "t": 1796877751269
   },
   "10778750266": {
    "n": "Jupiter Incident: 2011",
