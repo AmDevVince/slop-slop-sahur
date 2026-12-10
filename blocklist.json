@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T04:43:13.242Z",
- "count": 228,
+ "updated": "2026-12-10T04:44:03.823Z",
+ "count": 242,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -348,10 +348,20 @@
    "c": "Chiidoku",
    "t": 1796877407541
   },
+  "10673920146": {
+   "n": "[PLUS DAYS] Survive a Million Monkeys",
+   "c": "gorilla warfare.",
+   "t": 1796877833637
+  },
   "10717199977": {
    "n": "100 Days on Chunk ",
    "c": "Freshly Cooked Games",
    "t": 1796877433703
+  },
+  "10741019315": {
+   "n": "[🧣] Slime Drop: Squishy Merge",
+   "c": "Jelly Labs",
+   "t": 1796877811926
   },
   "10743048214": {
    "n": "FNaF World Multiplayer",
@@ -533,10 +543,20 @@
    "c": "Did I Axe",
    "t": 1796877282369
   },
+  "10768172922": {
+   "n": "RoWorld [World PvP]",
+   "c": "Torrey Pines",
+   "t": 1796877800758
+  },
   "10768266283": {
    "n": "[⌛10 DAYS!] Fearless Contract ",
    "c": "e4e5cat clan",
    "t": 1796876821700
+  },
+  "10768361234": {
+   "n": "[GAMEMODES!] Anime Waifu Bid",
+   "c": "JubeezCoorp",
+   "t": 1796877796500
   },
   "10768385990": {
    "n": "[🛡️] +1 Sword Vs Platforms",
@@ -603,6 +623,11 @@
    "c": "MultiGame Studios",
    "t": 1796877298182
   },
+  "10769279468": {
+   "n": "Build An Anime Character",
+   "c": "Tomark Interactive",
+   "t": 1796877808771
+  },
   "10769411520": {
    "n": "[UPD IMAGES] AFK Sorting",
    "c": "Sorting Studios!",
@@ -617,6 +642,11 @@
    "n": "ROLL YOUR TETO [RNG]",
    "c": "Defoko's Lab",
    "t": 1796877468197
+  },
+  "10769757641": {
+   "n": " [🌸] Steal an Anime Girl Card",
+   "c": "Collect Anime Star",
+   "t": 1796877817916
   },
   "10769835283": {
    "n": "[QOL🎉] Depth Incremental",
@@ -678,6 +708,11 @@
    "c": "Retro Sports Studios",
    "t": 1796876899869
   },
+  "10770896748": {
+   "n": "(Bugs fix)🎲Roll a Military Vehicle",
+   "c": "99'STUDIO",
+   "t": 1796877834740
+  },
   "10770915307": {
    "n": "[🧠] Ball Knowledge",
    "c": "Gray Games Official",
@@ -738,6 +773,21 @@
    "c": "Marvin's Cars",
    "t": 1796876916290
   },
+  "10772343854": {
+   "n": "❄️ +1 Anime Girls",
+   "c": "Bulletproof Development",
+   "t": 1796877806039
+  },
+  "10772543706": {
+   "n": "Sweep The Moon 🌕",
+   "c": "DomBlox Games",
+   "t": 1796877819935
+  },
+  "10772605468": {
+   "n": "My Gun Store [BETA]",
+   "c": "Klimsin Entertainment",
+   "t": 1796877832680
+  },
   "10772716677": {
    "n": "Ant Wars [🦟WASPS]",
    "c": "Christopher Stuff",
@@ -747,6 +797,11 @@
    "n": "[🌍W5] +1 Jutsu Evolution",
    "c": "Jutsu Master",
    "t": 1796877292125
+  },
+  "10772946647": {
+   "n": "Do Not Stop.",
+   "c": "make sure to drive fast",
+   "t": 1796877810461
   },
   "10772975459": {
    "n": "SMASH FUN!",
@@ -873,6 +928,11 @@
    "c": "6 or 7 figures",
    "t": 1796877319791
   },
+  "10774138833": {
+   "n": "(CHRISTMAS🎅) Build A Mogger!",
+   "c": "AE Studios!",
+   "t": 1796877797867
+  },
   "10774223573": {
    "n": "[👑MONARCH👑] +1 Leviathan Evolution",
    "c": "30 dollar games",
@@ -897,6 +957,11 @@
    "n": "[🧟] OUTBREAK",
    "c": "so realistic",
    "t": 1796876976880
+  },
+  "10774468452": {
+   "n": "❄️ Shovel the Snow",
+   "c": "Algo Notice Me",
+   "t": 1796877828901
   },
   "10774533985": {
    "n": " AEGIS",
@@ -1042,6 +1107,11 @@
    "n": "Hammer Million Nails 🔩",
    "c": "Milion Eksera",
    "t": 1796877032644
+  },
+  "10776691043": {
+   "n": "[🎁] Throw Food and Raise a Catgirl",
+   "c": "light wind",
+   "t": 1796877835508
   },
   "10776692342": {
    "n": "Snipe For Animals",
