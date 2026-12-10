@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T05:42:30.569Z",
- "count": 355,
+ "updated": "2026-12-10T05:42:38.755Z",
+ "count": 357,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -688,6 +688,11 @@
    "c": "Cacus Creations",
    "t": 1796877736297
   },
+  "10768765592": {
+   "n": "Smallville High [ALPHA]",
+   "c": "Nope_killem",
+   "t": 1796881352493
+  },
   "10768889694": {
    "n": " [🚂 UPD] Turret Barrage Defense",
    "c": "Barely Playable Games!",
@@ -862,6 +867,11 @@
    "n": "Cursed Voyage 💀",
    "c": "Hidden Relics",
    "t": 1796879853093
+  },
+  "10771100576": {
+   "n": "Mind vs Matter",
+   "c": "mind above matter",
+   "t": 1796881354532
   },
   "10771126051": {
    "n": "Bit Ghoul (KAKUJA)",
