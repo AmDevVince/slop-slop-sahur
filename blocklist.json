@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T04:33:47.373Z",
- "count": 104,
+ "updated": "2026-12-10T04:33:59.456Z",
+ "count": 107,
  "games": {
   "61497045": {
    "n": "Rival Realms",
@@ -82,6 +82,21 @@
    "n": "Idle Potato Game",
    "c": "(unknown)",
    "t": 1796877218263
+  },
+  "9678218860": {
+   "n": "Tsundere Quiz",
+   "c": "(unknown)",
+   "t": 1796877229758
+  },
+  "9774451882": {
+   "n": "Math Glass Bridge 🧠",
+   "c": "(unknown)",
+   "t": 1796877228533
+  },
+  "9796898051": {
+   "n": "Drill to Earth’s Core 🌎",
+   "c": "(unknown)",
+   "t": 1796877227371
   },
   "10081194651": {
    "n": "Pickaxe Tycoon ⛏️",
