@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T04:35:31.640Z",
- "count": 146,
+ "updated": "2026-12-10T04:35:45.955Z",
+ "count": 147,
  "games": {
   "61497045": {
    "n": "Rival Realms",
@@ -167,6 +167,11 @@
    "n": "Dead Rails OLD [Alpha]",
    "c": "Dead Rails OLD By Muriloshot",
    "t": 1796876759221
+  },
+  "10263732883": {
+   "n": "Tycoon But One Dropper 2",
+   "c": "BOG [But One Games]",
+   "t": 1796877337784
   },
   "10309128556": {
    "n": "HELLHOLE [🧟‍♂️]",
