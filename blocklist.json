@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T06:03:34.650Z",
- "count": 401,
+ "updated": "2026-12-10T06:03:49.788Z",
+ "count": 402,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -217,6 +217,11 @@
    "n": "+1 Speed Keyboard Escape | Candy & Chocolate",
    "c": "(unknown)",
    "t": 1796877207884
+  },
+  "9619718756": {
+   "n": "🎵 +1 Speed Phonk Escape",
+   "c": "Gift Games Studios",
+   "t": 1796882625608
   },
   "9655897254": {
    "n": "Idle Potato Game",
