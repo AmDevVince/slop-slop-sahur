@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T06:14:23.866Z",
- "count": 482,
+ "updated": "2026-12-10T06:14:52.538Z",
+ "count": 487,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -1878,10 +1878,20 @@
    "c": "OpenRange Games",
    "t": 1796882757545
   },
+  "10776969215": {
+   "n": "Climb Scary Santa Tower",
+   "c": "Penguin Pavilion",
+   "t": 1796883283342
+  },
   "10776995712": {
    "n": "BLOCK LIFE ",
    "c": "getmeagun",
    "t": 1796880433003
+  },
+  "10777079364": {
+   "n": "(UPDATE) FORM A FUNC TYCOON",
+   "c": "w01ffdev",
+   "t": 1796883285120
   },
   "10777088942": {
    "n": "[UPD] Pixel Heroes",
@@ -1898,6 +1908,11 @@
    "c": "Echoform",
    "t": 1796881335099
   },
+  "10777290967": {
+   "n": "Decorate a Dorm Room",
+   "c": "Keep Going Dorm",
+   "t": 1796883286209
+  },
   "10777301850": {
    "n": "[❄️] Roll a Username",
    "c": "wwwtalon",
@@ -1907,6 +1922,11 @@
    "n": " [🎄] Claw Heroes to Fight!",
    "c": "ArTi Games",
    "t": 1796877493222
+  },
+  "10777339959": {
+   "n": "🌳 Build Outdoor Houses!",
+   "c": "Looping Rooms LLC",
+   "t": 1796883287564
   },
   "10777351303": {
    "n": "Realistic Train Crashing [NEW]",
@@ -2017,6 +2037,11 @@
    "n": "The Tide Brings Them",
    "c": "Saltglass Games Official",
    "t": 1796880203929
+  },
+  "10778659040": {
+   "n": "Think Fast! Word Duel",
+   "c": "K4 Games 3",
+   "t": 1796883288510
   },
   "10778663791": {
    "n": "[NEW] Mission Jupiter",
