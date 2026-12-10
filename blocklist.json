@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T04:28:08.102Z",
- "count": 39,
+ "updated": "2026-12-10T04:28:30.457Z",
+ "count": 46,
  "games": {
   "653118530": {
    "n": "Zombie Stories",
@@ -98,6 +98,11 @@
    "c": "Defend the Garden 2",
    "t": 1796876774752
   },
+  "10764256384": {
+   "n": "PLINKY PLONKY",
+   "c": "Plinky Community",
+   "t": 1796876901541
+  },
   "10764613327": {
    "n": "🎧 GUESS THE SONG!",
    "c": "First Note",
@@ -137,6 +142,11 @@
    "n": "[❄️] +1 Gun Forge",
    "c": "Battle Carrots",
    "t": 1796876804305
+  },
+  "10767386157": {
+   "n": "Chop A Forest",
+   "c": "WCT Capital",
+   "t": 1796876900388
   },
   "10767748128": {
    "n": "[⚔️] PIT PVP",
@@ -197,6 +207,31 @@
    "n": "Sell a Million Sushi",
    "c": "Popular Marketplace",
    "t": 1796876878089
+  },
+  "10770749234": {
+   "n": "Retro Football",
+   "c": "Retro Sports Studios",
+   "t": 1796876899869
+  },
+  "10771159260": {
+   "n": "[🎄] Dig Deep ⛏️ [UNLIMITED]",
+   "c": "Hypr Games",
+   "t": 1796876888099
+  },
+  "10771301383": {
+   "n": "Pixel Shift",
+   "c": "OfficialAxelStudios",
+   "t": 1796876889666
+  },
+  "10771317358": {
+   "n": "Zombies vs. Plants",
+   "c": "#CCU",
+   "t": 1796876892022
+  },
+  "10771509918": {
+   "n": "[📅ADVENT] Egg Farm Simulator [MODDED]",
+   "c": "EFSR",
+   "t": 1796876894795
   }
  }
 }
