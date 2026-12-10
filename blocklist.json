@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T06:02:56.340Z",
- "count": 399,
+ "updated": "2026-12-10T06:03:03.501Z",
+ "count": 400,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -147,6 +147,11 @@
    "n": "[❄️] Case Simulator RNG ",
    "c": "games by cool people",
    "t": 1796880087910
+  },
+  "8840856120": {
+   "n": "[🏴‍☠️] 50 Days on a Raft 🌊",
+   "c": "Ocean Survival",
+   "t": 1796882579309
   },
   "8964844004": {
    "n": "My Boba Stand",
