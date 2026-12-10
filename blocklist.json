@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T05:41:18.450Z",
- "count": 342,
+ "updated": "2026-12-10T05:41:26.220Z",
+ "count": 344,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -1653,6 +1653,11 @@
    "c": "I Think We're Safe",
    "t": 1796880074690
   },
+  "10782330884": {
+   "n": "[🌱RELEASE❄️] My Monster Garden",
+   "c": "DefaultGames Inc.",
+   "t": 1796881278663
+  },
   "10782335705": {
    "n": "HUSS Village",
    "c": "Orbito Studio",
@@ -1692,6 +1697,11 @@
    "n": "Aura Clicker ",
    "c": "ViralGamesDev",
    "t": 1796878226137
+  },
+  "10783020566": {
+   "n": "Chop Trees For Dinosaurs",
+   "c": "Every group name is taken so idk what to name",
+   "t": 1796881280318
   },
   "10783023323": {
    "n": "Pixel Monster Evolution",
