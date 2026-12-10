@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T06:01:12.674Z",
- "count": 388,
+ "updated": "2026-12-10T06:01:24.140Z",
+ "count": 390,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -1393,6 +1393,11 @@
    "c": "SendyStudios",
    "t": 1796877534571
   },
+  "10775685374": {
+   "n": "Realistic Plane Crashing [UPD 4]",
+   "c": "For Plane Lovers!",
+   "t": 1796882474983
+  },
   "10775719846": {
    "n": "Hunter's farm",
    "c": "RainyLadislav",
@@ -1437,6 +1442,11 @@
    "n": "[SZN❄️] Fat Basketball 🏀",
    "c": "Arcade Basketball",
    "t": 1796877489166
+  },
+  "10776457073": {
+   "n": "[2 Player] Similar Quiz",
+   "c": "TESTS ARE FUN CORP",
+   "t": 1796882477139
   },
   "10776505075": {
    "n": "Build an AI",
