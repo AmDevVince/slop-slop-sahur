@@ -1,6 +1,42 @@
 {
  "version": 1,
- "updated": "2026-12-10T04:24:47.014Z",
- "count": 0,
- "games": {}
+ "updated": "2026-12-10T04:25:42.794Z",
+ "count": 7,
+ "games": {
+  "10081194651": {
+   "n": "Pickaxe Tycoon ⛏️",
+   "c": "Popular Marketplace",
+   "t": 1796876704758
+  },
+  "10616474341": {
+   "n": "Huss Rooms | [Locust]",
+   "c": "Survive Clark Community",
+   "t": 1796876694582
+  },
+  "10743048214": {
+   "n": "FNaF World Multiplayer",
+   "c": "Sunny_Verified",
+   "t": 1796876696737
+  },
+  "10747794351": {
+   "n": "DA MISERY OBBY",
+   "c": "ProtoStudio",
+   "t": 1796876725576
+  },
+  "10759802709": {
+   "n": "Drop Balls for Baddies",
+   "c": "Dropping Games 2",
+   "t": 1796876719946
+  },
+  "10761115872": {
+   "n": "[UPDATE] La Peace Obby",
+   "c": "VAsyan Games",
+   "t": 1796876711761
+  },
+  "10761799890": {
+   "n": "[UPD] Anime Zombie Arena",
+   "c": "Rubicon Z",
+   "t": 1796876732719
+  }
+ }
 }
