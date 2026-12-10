@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T05:50:56.259Z",
- "count": 369,
+ "updated": "2026-12-10T05:51:06.444Z",
+ "count": 373,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -1603,6 +1603,11 @@
    "c": "RLGOD1226",
    "t": 1796878186555
   },
+  "10780394575": {
+   "n": "Clearing of Wonders",
+   "c": "YoliYoliland192",
+   "t": 1796881856975
+  },
   "10780493935": {
    "n": "Flick for animals",
    "c": "Flick them all",
@@ -1703,6 +1708,11 @@
    "c": "Oni Interactive",
    "t": 1796881390953
   },
+  "10781869302": {
+   "n": "Crate Clash: Arena Brawls",
+   "c": "JohnRiddle4885",
+   "t": 1796881860316
+  },
   "10781884518": {
    "n": "Don't Explode the Lab",
    "c": "TheOnlyGlitchChick",
@@ -1788,6 +1798,11 @@
    "c": "SketchLab",
    "t": 1796880216849
   },
+  "10782747864": {
+   "n": "[🏓] Ping Pong Legends",
+   "c": "Dashly Studios",
+   "t": 1796881861077
+  },
   "10782819270": {
    "n": "Château mystérieux",
    "c": "maxizedz",
@@ -1817,6 +1832,11 @@
    "n": "Throw seed into space",
    "c": "1%.Algorithm",
    "t": 1796881661344
+  },
+  "10783018181": {
+   "n": "Skip the Line!",
+   "c": "6FD Studio",
+   "t": 1796881862157
   },
   "10783020454": {
    "n": "Cast Spells For Animals",
