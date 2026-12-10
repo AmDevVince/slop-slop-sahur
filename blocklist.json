@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T07:08:09.004Z",
- "count": 517,
+ "updated": "2026-12-10T07:09:10.826Z",
+ "count": 518,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -2197,6 +2197,11 @@
    "n": "[NEW] Mission Jupiter",
    "c": "A_M games",
    "t": 1796880205608
+  },
+  "10778732208": {
+   "n": "Kidnap Your Favorite Streamer",
+   "c": "*BARK BARK*",
+   "t": 1796886546406
   },
   "10778750266": {
    "n": "Jupiter Incident: 2011",
