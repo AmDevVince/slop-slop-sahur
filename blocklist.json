@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T06:01:35.633Z",
- "count": 392,
+ "updated": "2026-12-10T06:01:48.570Z",
+ "count": 396,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -1808,6 +1808,11 @@
    "c": "TheOnlyGlitchChick",
    "t": 1796880775733
   },
+  "10781893704": {
+   "n": "Grow a Brainrot",
+   "c": "Op3rator31",
+   "t": 1796882500227
+  },
   "10781918005": {
    "n": "Punch for Secret Animals",
    "c": "BLOIS STUDIO",
@@ -1828,10 +1833,20 @@
    "c": "Cube Forge Studios",
    "t": 1796877071248
   },
+  "10782024187": {
+   "n": "Drop an Egg into the Ocean",
+   "c": "GeorgeCreatess",
+   "t": 1796882501827
+  },
   "10782105809": {
    "n": "원석을 파괴하세요!(RNG)",
    "c": "STWGFFW",
    "t": 1796880072840
+  },
+  "10782111745": {
+   "n": "[🚀 SPACE] Don't Pop the Bubble 🫧",
+   "c": "Marvins13105",
+   "t": 1796882503184
   },
   "10782158033": {
    "n": "Beat The AI",
@@ -1947,6 +1962,11 @@
    "n": "Pixel Monster Evolution",
    "c": "Dizzy's studio",
    "t": 1796878210599
+  },
+  "10783064642": {
+   "n": "Tire Launch",
+   "c": "Kr1Kall",
+   "t": 1796882504377
   },
   "77649408247578": {
    "n": "Dungeon Quest Reborn",
