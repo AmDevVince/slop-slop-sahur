@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T06:02:09.401Z",
- "count": 397,
+ "updated": "2026-12-10T06:02:56.340Z",
+ "count": 399,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -113,6 +113,11 @@
    "c": "Undead Dev.",
    "t": 1796877390397
   },
+  "8360859439": {
+   "n": "Gold Hunters 2.0",
+   "c": "World Gold Council",
+   "t": 1796882565316
+  },
   "8498377151": {
    "n": "[DEADLY] Voxel Gun",
    "c": "Voxel Gun",
@@ -127,6 +132,11 @@
    "n": "Champions: Summon Your Team",
    "c": "Champions Official Group",
    "t": 1796877176915
+  },
+  "8739739464": {
+   "n": "Terraria Tower Defense",
+   "c": "Monster's Games",
+   "t": 1796882569177
   },
   "8776018564": {
    "n": "24 Hours Overnight",
