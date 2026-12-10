@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T04:31:46.708Z",
- "count": 88,
+ "updated": "2026-12-10T04:32:15.870Z",
+ "count": 91,
  "games": {
   "653118530": {
    "n": "Zombie Stories",
@@ -22,6 +22,16 @@
    "n": "Pixel Blade",
    "c": "Frost Blade Games",
    "t": 1796877098506
+  },
+  "6502073705": {
+   "n": "Legend1dairy's Place",
+   "c": "Legend1dairy",
+   "t": 1796877118717
+  },
+  "7073604286": {
+   "n": "Dog Walk 🐶 [2 Player Obby]",
+   "c": "Yamato Studios x Foxique",
+   "t": 1796877120995
   },
   "10081194651": {
    "n": "Pickaxe Tycoon ⛏️",
@@ -422,6 +432,11 @@
    "n": "[SEASON 1] Killstreak FFA",
    "c": "MoonriseStudio",
    "t": 1796877049560
+  },
+  "10777560701": {
+   "n": "+1 Sandevistan speedster",
+   "c": "Real devs IRL",
+   "t": 1796877127472
   },
   "10778750266": {
    "n": "Jupiter Incident: 2011",
