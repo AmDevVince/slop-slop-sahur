@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T04:27:34.280Z",
- "count": 32,
+ "updated": "2026-12-10T04:28:08.102Z",
+ "count": 39,
  "games": {
   "653118530": {
    "n": "Zombie Stories",
@@ -22,6 +22,11 @@
    "n": "Would You Rather: Avatar Tower 👚",
    "c": "8 Inc",
    "t": 1796876807790
+  },
+  "10138977250": {
+   "n": "Become a Billionaire 💸",
+   "c": "0 Visits Games",
+   "t": 1796876857593
   },
   "10206111727": {
    "n": "Dead Rails OLD [Alpha]",
@@ -162,6 +167,36 @@
    "n": "Create Swords!",
    "c": "ADEM Games",
    "t": 1796876845852
+  },
+  "10769835283": {
+   "n": "[QOL🎉] Depth Incremental",
+   "c": "Core Loop",
+   "t": 1796876858722
+  },
+  "10769941703": {
+   "n": "13 Days to Escape [ALPHA]",
+   "c": "RoDark Studios",
+   "t": 1796876860880
+  },
+  "10769950871": {
+   "n": "Dungeon Quest Immortal",
+   "c": "beansPlaysDQ",
+   "t": 1796876873962
+  },
+  "10769971332": {
+   "n": "[UPDATE] Bloxiom 📊",
+   "c": "Bloxiom",
+   "t": 1796876867560
+  },
+  "10770117276": {
+   "n": "地牢探险游戏 (DUNGEON GAME)",
+   "c": "qDevVince",
+   "t": 1796876876602
+  },
+  "10770628276": {
+   "n": "Sell a Million Sushi",
+   "c": "Popular Marketplace",
+   "t": 1796876878089
   }
  }
 }
