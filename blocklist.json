@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T05:59:21.612Z",
- "count": 381,
+ "updated": "2026-12-10T05:59:54.181Z",
+ "count": 382,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -722,6 +722,11 @@
    "n": " [🚂 UPD] Turret Barrage Defense",
    "c": "Barely Playable Games!",
    "t": 1796877563466
+  },
+  "10768964431": {
+   "n": "Noob Invasion",
+   "c": "re_wind",
+   "t": 1796882389846
   },
   "10768999716": {
    "n": "Build to Fight Zombies",
