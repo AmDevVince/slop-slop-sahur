@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T05:51:33.448Z",
- "count": 374,
+ "updated": "2026-12-10T05:51:41.324Z",
+ "count": 376,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -1503,6 +1503,11 @@
    "c": "monuturus0607",
    "t": 1796880043623
   },
+  "10778526691": {
+   "n": "[CHAPTER 1] Urbex Tapes",
+   "c": "scrvwedblox",
+   "t": 1796881894305
+  },
   "10778609522": {
    "n": "My Billionaire Soccer Squad",
    "c": "The Two Big C's",
@@ -1617,6 +1622,11 @@
    "n": "Flick for animals",
    "c": "Flick them all",
    "t": 1796880046727
+  },
+  "10780686109": {
+   "n": "[🎄] Run a Diner!",
+   "c": "This Might Be Fun",
+   "t": 1796881897150
   },
   "10780737382": {
    "n": "Drop an Egg into Abyss",
