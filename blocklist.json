@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T06:08:42.650Z",
- "count": 432,
+ "updated": "2026-12-10T06:08:58.281Z",
+ "count": 433,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -97,6 +97,11 @@
    "n": "Dog Walk 🐶 [2 Player Obby]",
    "c": "Yamato Studios x Foxique",
    "t": 1796877120995
+  },
+  "7411615879": {
+   "n": "[ZANY ZANY] Trend City RP 🎶",
+   "c": "OofMayy Studios",
+   "t": 1796882934078
   },
   "7529591378": {
    "n": "[ALPHA] Practical Basketball",
