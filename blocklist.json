@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T06:10:12.695Z",
- "count": 442,
+ "updated": "2026-12-10T06:10:29.118Z",
+ "count": 444,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -773,6 +773,11 @@
    "c": "Blackbox Express",
    "t": 1796877562206
   },
+  "10767668405": {
+   "n": "Track & Field Dreams {UPGRADE ABILITY}",
+   "c": "Cdevs22",
+   "t": 1796883022277
+  },
   "10767704852": {
    "n": "One A Day 🧩 100+ Daily Puzzles",
    "c": "Cognify",
@@ -787,6 +792,11 @@
    "n": "Build a Fort Army",
    "c": "Hype Interactive",
    "t": 1796876815112
+  },
+  "10767975875": {
+   "n": "[🔥UPD] Tiny Snipers",
+   "c": "Strafe Jump",
+   "t": 1796883024870
   },
   "10768082964": {
    "n": "Crack Verity",
