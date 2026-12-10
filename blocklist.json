@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T06:44:55.080Z",
- "count": 507,
+ "updated": "2026-12-10T06:45:00.658Z",
+ "count": 508,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -1932,6 +1932,11 @@
    "n": "Build an AI",
    "c": "dog go brrrrr",
    "t": 1796877028213
+  },
+  "10776569280": {
+   "n": "[🎯] Ragdoll Quickdraw",
+   "c": "Jelly Apples",
+   "t": 1796885095457
   },
   "10776574667": {
    "n": "Hammer Million Nails 🔩",
