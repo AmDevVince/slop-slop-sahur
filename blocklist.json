@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T05:29:07.791Z",
- "count": 317,
+ "updated": "2026-12-10T05:29:19.559Z",
+ "count": 320,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -67,6 +67,11 @@
    "n": "Dog Walk 🐶 [2 Player Obby]",
    "c": "Yamato Studios x Foxique",
    "t": 1796877120995
+  },
+  "7529591378": {
+   "n": "[ALPHA] Practical Basketball",
+   "c": "Practical's Games",
+   "t": 1796880554558
   },
   "7546582051": {
    "n": "[🎁 ADVENT] Dungeon Heroes ",
@@ -1508,6 +1513,11 @@
    "c": "COBRAKEVIN",
    "t": 1796880064261
   },
+  "10781709812": {
+   "n": "[🏂] Ride a Snowboard!",
+   "c": "6767676741414141BBR",
+   "t": 1796880551301
+  },
   "10781918005": {
    "n": "Punch for Secret Animals",
    "c": "BLOIS STUDIO",
@@ -1527,6 +1537,11 @@
    "n": "원석을 파괴하세요!(RNG)",
    "c": "STWGFFW",
    "t": 1796880072840
+  },
+  "10782161729": {
+   "n": "Ro Theft City",
+   "c": "High Tales",
+   "t": 1796880552134
   },
   "10782261366": {
    "n": "Dream Shift ",
