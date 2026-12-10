@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T04:33:37.127Z",
- "count": 103,
+ "updated": "2026-12-10T04:33:47.373Z",
+ "count": 104,
  "games": {
   "61497045": {
    "n": "Rival Realms",
@@ -77,6 +77,11 @@
    "n": "+1 Speed Keyboard Escape | Candy & Chocolate",
    "c": "(unknown)",
    "t": 1796877207884
+  },
+  "9655897254": {
+   "n": "Idle Potato Game",
+   "c": "(unknown)",
+   "t": 1796877218263
   },
   "10081194651": {
    "n": "Pickaxe Tycoon ⛏️",
