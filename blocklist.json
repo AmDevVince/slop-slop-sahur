@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T06:00:41.406Z",
- "count": 385,
+ "updated": "2026-12-10T06:00:57.182Z",
+ "count": 387,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -1053,6 +1053,11 @@
    "c": "InfernoDrive Studios",
    "t": 1796877385288
   },
+  "10772997381": {
+   "n": "UNC [Horror]",
+   "c": "SquidSociety",
+   "t": 1796882441722
+  },
   "10773001670": {
    "n": "[RANKED] Towers of Fortune",
    "c": "900 Pixels",
@@ -1192,6 +1197,11 @@
    "n": " [🌎W3] Multiply Your Army!",
    "c": "6 or 7 figures",
    "t": 1796877319791
+  },
+  "10774046818": {
+   "n": "[❄️2 DAYS] Operation Z-Day",
+   "c": "jCaffie",
+   "t": 1796882452996
   },
   "10774138833": {
    "n": "(CHRISTMAS🎅) Build A Mogger!",
