@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T05:17:16.708Z",
- "count": 265,
+ "updated": "2026-12-10T05:17:31.668Z",
+ "count": 267,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -658,10 +658,20 @@
    "c": "MultiGame Studios",
    "t": 1796877298182
   },
+  "10769225661": {
+   "n": "[NEW🌍] Rule The Globe!",
+   "c": "Starium Games",
+   "t": 1796879845064
+  },
   "10769279468": {
    "n": "Build An Anime Character",
    "c": "Tomark Interactive",
    "t": 1796877808771
+  },
+  "10769361895": {
+   "n": "🎄LINE UP! Metro Tycoon",
+   "c": "3C GAMES",
+   "t": 1796879847481
   },
   "10769411520": {
    "n": "[UPD IMAGES] AFK Sorting",
