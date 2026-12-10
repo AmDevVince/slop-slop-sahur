@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T06:01:48.570Z",
- "count": 396,
+ "updated": "2026-12-10T06:02:09.401Z",
+ "count": 397,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -57,6 +57,11 @@
    "n": "Wordie🧩",
    "c": "Puzzle Empire.",
    "t": 1796877278659
+  },
+  "5995470825": {
+   "n": "🔥Hypershot",
+   "c": "Frosted Studio",
+   "t": 1796882525110
   },
   "6161049307": {
    "n": "Pixel Blade",
