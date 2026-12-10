@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T04:22:57.996Z",
- "count": 62,
+ "updated": "2026-12-10T04:23:33.744Z",
+ "count": 70,
  "games": {
   "16680835": {
    "n": "Notoriety: A PAYDAY® Experience",
@@ -312,6 +312,46 @@
    "n": "Booga Booga [Christmas! ❄️]",
    "c": "Gang O' Fries Entertainment",
    "t": 1796876567799
+  },
+  "4161745937": {
+   "n": "Mini Empires",
+   "c": "VIREAL",
+   "t": 1796876587961
+  },
+  "4165264097": {
+   "n": " Reign Fall",
+   "c": "Vojtech Gaming",
+   "t": 1796876589016
+  },
+  "4185859072": {
+   "n": "Untitled Game",
+   "c": "Vince's Den",
+   "t": 1796876592116
+  },
+  "4201418016": {
+   "n": "💵2X Fabled Legacy! RPG",
+   "c": "Fabled Legacy",
+   "t": 1796876593337
+  },
+  "10039338037": {
+   "n": "[🌽] Build A Ring Farm",
+   "c": "Gamecreates",
+   "t": 1796876598675
+  },
+  "10047508216": {
+   "n": "Coding Cookies",
+   "c": "Assessment Tools",
+   "t": 1796876599675
+  },
+  "10048153624": {
+   "n": "Mad Paintball: Definitive Edition",
+   "c": "Squidbyte",
+   "t": 1796876600785
+  },
+  "10074153233": {
+   "n": "[😺CAT] SIM X 2021",
+   "c": "CansGames Reborn",
+   "t": 1796876601912
   }
  }
 }
