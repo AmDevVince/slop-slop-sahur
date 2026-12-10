@@ -1,8 +1,13 @@
 {
  "version": 1,
- "updated": "2026-12-10T04:33:09.818Z",
- "count": 97,
+ "updated": "2026-12-10T04:33:37.127Z",
+ "count": 103,
  "games": {
+  "61497045": {
+   "n": "Rival Realms",
+   "c": "deadmanaustin",
+   "t": 1796877193788
+  },
   "653118530": {
    "n": "Zombie Stories",
    "c": "PANDEMIC.",
@@ -57,6 +62,21 @@
    "n": "One Stroke Puzzle  | Swipe & Think!",
    "c": "EvoGameStudio",
    "t": 1796877179842
+  },
+  "9363735110": {
+   "n": "[🌊] Escape Tsunami For Brainrots!",
+   "c": "(unknown)",
+   "t": 1796877199693
+  },
+  "9520942036": {
+   "n": "Highway of the Dead",
+   "c": "(unknown)",
+   "t": 1796877203071
+  },
+  "9584852943": {
+   "n": "+1 Speed Keyboard Escape | Candy & Chocolate",
+   "c": "(unknown)",
+   "t": 1796877207884
   },
   "10081194651": {
    "n": "Pickaxe Tycoon ⛏️",
@@ -177,6 +197,11 @@
    "n": "[❄️UPD] Breach the Bastion: Spire Deck Builder",
    "c": "Cheesy Games Studios OriginalsTM",
    "t": 1796876811718
+  },
+  "10765476543": {
+   "n": "State Connect [MOON🌑]",
+   "c": "WE Interactive",
+   "t": 1796877192627
   },
   "10765625118": {
    "n": "THE CONE ",
@@ -347,6 +372,11 @@
    "n": "Throw Food For Baddies",
    "c": "Collect Rare Baddies",
    "t": 1796876964911
+  },
+  "10773907070": {
+   "n": "RoChess!",
+   "c": "1 Elo Chess",
+   "t": 1796877189816
   },
   "10773908300": {
    "n": "[⛳] Golf For Animals",
