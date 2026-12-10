@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T07:04:08.922Z",
- "count": 511,
+ "updated": "2026-12-10T07:04:19.906Z",
+ "count": 514,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -2108,6 +2108,11 @@
    "c": "G's Wonderland",
    "t": 1796880925412
   },
+  "10777930787": {
+   "n": "[🎄ADVENT] Sanrio Card Opening",
+   "c": "Kitty Cards",
+   "t": 1796886250056
+  },
   "10777932984": {
    "n": "Geography Duels",
    "c": "Fallen Studious",
@@ -2128,10 +2133,20 @@
    "c": "Studio 812",
    "t": 1796877751269
   },
+  "10778195311": {
+   "n": "+1 Stand Evolution",
+   "c": "boats against the current",
+   "t": 1796886252199
+  },
   "10778224797": {
    "n": "Zombie Mode | Save the World",
    "c": "kakawququ",
    "t": 1796880454299
+  },
+  "10778253508": {
+   "n": "PlaneNG [Crash Physics]",
+   "c": "pull up terrain terrain",
+   "t": 1796886255711
   },
   "10778522021": {
    "n": "Candy for Animals",
