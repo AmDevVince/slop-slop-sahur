@@ -1,8 +1,13 @@
 {
  "version": 1,
- "updated": "2026-12-10T04:26:12.543Z",
- "count": 9,
+ "updated": "2026-12-10T04:27:14.778Z",
+ "count": 28,
  "games": {
+  "653118530": {
+   "n": "Zombie Stories",
+   "c": "PANDEMIC.",
+   "t": 1796876792729
+  },
   "3232181171": {
    "n": "The Backrooms With Guns",
    "c": "Floridoit",
@@ -13,10 +18,40 @@
    "c": "Popular Marketplace",
    "t": 1796876704758
   },
+  "10097037814": {
+   "n": "Would You Rather: Avatar Tower 👚",
+   "c": "8 Inc",
+   "t": 1796876807790
+  },
   "10206111727": {
    "n": "Dead Rails OLD [Alpha]",
    "c": "Dead Rails OLD By Muriloshot",
    "t": 1796876759221
+  },
+  "10309128556": {
+   "n": "HELLHOLE [🧟‍♂️]",
+   "c": "Game Chefs",
+   "t": 1796876776116
+  },
+  "10391036163": {
+   "n": "Anomaly Detected",
+   "c": "BanuTheCat",
+   "t": 1796876806656
+  },
+  "10424107160": {
+   "n": "[❄️EVENT] Survive The Night TD",
+   "c": "Duni&Minion",
+   "t": 1796876796341
+  },
+  "10448271282": {
+   "n": "fool_",
+   "c": "soulwarsloser2",
+   "t": 1796876785763
+  },
+  "10593720957": {
+   "n": "[XMAS 🎄] Phonk Clicker 🎵",
+   "c": "Phonk Devs",
+   "t": 1796876809472
   },
   "10616474341": {
    "n": "Huss Rooms | [Locust]",
@@ -47,6 +82,66 @@
    "n": "[UPD] Anime Zombie Arena",
    "c": "Rubicon Z",
    "t": 1796876732719
+  },
+  "10763830934": {
+   "n": " 【📜Update】Merge Plants VS Zombies",
+   "c": "Defend the Garden 2",
+   "t": 1796876774752
+  },
+  "10764613327": {
+   "n": "🎧 GUESS THE SONG!",
+   "c": "First Note",
+   "t": 1796876778693
+  },
+  "10764665412": {
+   "n": "Be a Bowling Ball",
+   "c": "That's How I Roll",
+   "t": 1796876825332
+  },
+  "10764719172": {
+   "n": "[UPDATE] Capybara Mine",
+   "c": "Dojo Empire",
+   "t": 1796876779893
+  },
+  "10764797850": {
+   "n": "[NEW] MUSOR DROP",
+   "c": "Rhine่",
+   "t": 1796876782859
+  },
+  "10765444160": {
+   "n": "[❄️UPD] Breach the Bastion: Spire Deck Builder",
+   "c": "Cheesy Games Studios OriginalsTM",
+   "t": 1796876811718
+  },
+  "10765625118": {
+   "n": "THE CONE ",
+   "c": "• DELTA •",
+   "t": 1796876795107
+  },
+  "10766181632": {
+   "n": "⛏️ Delve [UPD]",
+   "c": "Treasure Goblin",
+   "t": 1796876801045
+  },
+  "10766957927": {
+   "n": "[❄️] +1 Gun Forge",
+   "c": "Battle Carrots",
+   "t": 1796876804305
+  },
+  "10767748128": {
+   "n": "[⚔️] PIT PVP",
+   "c": "ravioli gang",
+   "t": 1796876813816
+  },
+  "10767751960": {
+   "n": "Build a Fort Army",
+   "c": "Hype Interactive",
+   "t": 1796876815112
+  },
+  "10768266283": {
+   "n": "[⌛10 DAYS!] Fearless Contract ",
+   "c": "e4e5cat clan",
+   "t": 1796876821700
   }
  }
 }
