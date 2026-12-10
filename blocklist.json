@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T04:44:32.805Z",
- "count": 244,
+ "updated": "2026-12-10T04:49:55.835Z",
+ "count": 247,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -32,6 +32,11 @@
    "n": "IQ Test 🧠",
    "c": "Cranky Games",
    "t": 1796877383246
+  },
+  "4778845442": {
+   "n": "[🎄XMAS] Toilet Tower Defense",
+   "c": "Telanthric Development",
+   "t": 1796878184231
   },
   "4983034985": {
    "n": "Conquer The World WW2 [⚓Navy ]",
@@ -352,6 +357,11 @@
    "n": "[PLUS DAYS] Survive a Million Monkeys",
    "c": "gorilla warfare.",
    "t": 1796877833637
+  },
+  "10685252099": {
+   "n": "CROWNMARCH [ARMY BATTLE]",
+   "c": "Easy Beach",
+   "t": 1796878187501
   },
   "10717199977": {
    "n": "100 Days on Chunk ",
@@ -1202,6 +1212,11 @@
    "n": "Collect the Cargo ",
    "c": "1K+ CCU Games",
    "t": 1796877317642
+  },
+  "10780287933": {
+   "n": "Groundbreak [Build, Rent & Flip]",
+   "c": "RLGOD1226",
+   "t": 1796878186555
   },
   "10781459498": {
    "n": "Basic Fighting Arena",
