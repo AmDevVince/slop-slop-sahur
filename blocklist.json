@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T05:23:41.243Z",
- "count": 299,
+ "updated": "2026-12-10T05:23:46.555Z",
+ "count": 300,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -187,6 +187,11 @@
    "n": "Train Your Scrap Bot",
    "c": "(unknown)",
    "t": 1796877253790
+  },
+  "9677117262": {
+   "n": "KPop Demon Hunters Color Bridge",
+   "c": "Apex Tech.",
+   "t": 1796880222161
   },
   "9678218860": {
    "n": "Tsundere Quiz",
