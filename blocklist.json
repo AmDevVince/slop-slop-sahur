@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T04:32:15.870Z",
- "count": 91,
+ "updated": "2026-12-10T04:32:38.950Z",
+ "count": 95,
  "games": {
   "653118530": {
    "n": "Zombie Stories",
@@ -32,6 +32,21 @@
    "n": "Dog Walk 🐶 [2 Player Obby]",
    "c": "Yamato Studios x Foxique",
    "t": 1796877120995
+  },
+  "7726043256": {
+   "n": "[2X] Last Run",
+   "c": "Tall Games",
+   "t": 1796877149614
+  },
+  "8014099969": {
+   "n": "Protect The House From Monsters",
+   "c": "Mango Jungle",
+   "t": 1796877142704
+  },
+  "8134040028": {
+   "n": "Phonk Clicker!",
+   "c": "Definitely Not Brainrot Games",
+   "t": 1796877143839
   },
   "10081194651": {
    "n": "Pickaxe Tycoon ⛏️",
@@ -227,6 +242,11 @@
    "n": "[UPDATE] Bloxiom 📊",
    "c": "Bloxiom",
    "t": 1796876867560
+  },
+  "10770116541": {
+   "n": "Left 4 Death",
+   "c": "cyph studio",
+   "t": 1796877140467
   },
   "10770117276": {
    "n": "地牢探险游戏 (DUNGEON GAME)",
