@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T05:23:46.555Z",
- "count": 300,
+ "updated": "2026-12-10T05:27:19.787Z",
+ "count": 305,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -818,6 +818,11 @@
    "c": "Hidden Relics",
    "t": 1796879853093
   },
+  "10771126051": {
+   "n": "Bit Ghoul (KAKUJA)",
+   "c": "Kurova Studios",
+   "t": 1796880426342
+  },
   "10771159260": {
    "n": "[🎄] Dig Deep ⛏️ [UNLIMITED]",
    "c": "Hypr Games",
@@ -947,6 +952,11 @@
    "n": "[💎 GEM] Unscrew Every Screw",
    "c": "Omochi Guild",
    "t": 1796877276916
+  },
+  "10773109057": {
+   "n": "Brick a House",
+   "c": "Nicow Community",
+   "t": 1796880428169
   },
   "10773150670": {
    "n": "Realistic Hunting",
@@ -1228,6 +1238,11 @@
    "c": "BluePrintCreative",
    "t": 1796877021081
   },
+  "10775965592": {
+   "n": "[CALENDAR] Steal a Present! 🎁",
+   "c": "Gifting Studio",
+   "t": 1796880429779
+  },
   "10775974756": {
    "n": "UNLISTED TAPES",
    "c": "VHS Horrors",
@@ -1288,6 +1303,11 @@
    "c": "Herca studio",
    "t": 1796877491100
   },
+  "10776995712": {
+   "n": "BLOCK LIFE ",
+   "c": "getmeagun",
+   "t": 1796880433003
+  },
   "10777088942": {
    "n": "[UPD] Pixel Heroes",
    "c": "BITSTORMGAMES",
@@ -1317,6 +1337,11 @@
    "n": "[NORTH POLE🎅] Dig the Desert!",
    "c": "1999Studios",
    "t": 1796877051929
+  },
+  "10777416515": {
+   "n": "The Lamp",
+   "c": "Ender Team.",
+   "t": 1796880434603
   },
   "10777472158": {
    "n": "Plant grass on Mars",
