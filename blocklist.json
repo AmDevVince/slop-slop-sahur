@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T05:51:41.324Z",
- "count": 376,
+ "updated": "2026-12-10T05:51:55.298Z",
+ "count": 378,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -67,6 +67,11 @@
    "n": "Legend1dairy's Place",
    "c": "Legend1dairy",
    "t": 1796877118717
+  },
+  "6885018860": {
+   "n": "[🎄XMAS] Toilet Tower Empire Defense",
+   "c": "T.T.E.D",
+   "t": 1796881911129
   },
   "7073604286": {
    "n": "Dog Walk 🐶 [2 Player Obby]",
@@ -1817,6 +1822,11 @@
    "n": "[🏓] Ping Pong Legends",
    "c": "Dashly Studios",
    "t": 1796881861077
+  },
+  "10782758088": {
+   "n": "Stock Market Mayhem",
+   "c": "DomDom2013123",
+   "t": 1796881907600
   },
   "10782819270": {
    "n": "Château mystérieux",
