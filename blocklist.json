@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T04:33:59.456Z",
- "count": 107,
+ "updated": "2026-12-10T04:35:31.640Z",
+ "count": 146,
  "games": {
   "61497045": {
    "n": "Rival Realms",
@@ -22,6 +22,11 @@
    "n": "Colony",
    "c": "Crunchy Orc",
    "t": 1796877086732
+  },
+  "5905501282": {
+   "n": "Wordie🧩",
+   "c": "Puzzle Empire.",
+   "t": 1796877278659
   },
   "6161049307": {
    "n": "Pixel Blade",
@@ -63,6 +68,11 @@
    "c": "EvoGameStudio",
    "t": 1796877179842
   },
+  "9348272796": {
+   "n": "[UPDATE] Survive Zombie Arena",
+   "c": "(unknown)",
+   "t": 1796877308928
+  },
   "9363735110": {
    "n": "[🌊] Escape Tsunami For Brainrots!",
    "c": "(unknown)",
@@ -83,10 +93,20 @@
    "c": "(unknown)",
    "t": 1796877218263
   },
+  "9671344051": {
+   "n": "Train Your Scrap Bot",
+   "c": "(unknown)",
+   "t": 1796877253790
+  },
   "9678218860": {
    "n": "Tsundere Quiz",
    "c": "(unknown)",
    "t": 1796877229758
+  },
+  "9757678202": {
+   "n": "Doom Mountain 🗻",
+   "c": "(unknown)",
+   "t": 1796877316870
   },
   "9774451882": {
    "n": "Math Glass Bridge 🧠",
@@ -98,15 +118,45 @@
    "c": "(unknown)",
    "t": 1796877227371
   },
+  "9802644580": {
+   "n": "Summon Heroes [❄️]",
+   "c": "Summon Heroes | Twin Atlas",
+   "t": 1796877252664
+  },
+  "9900286623": {
+   "n": "[🎃]Hold the Door: Zombie Defense",
+   "c": "(unknown)",
+   "t": 1796877250741
+  },
+  "9931749389": {
+   "n": "Dungeon Quest Reborn",
+   "c": "(unknown)",
+   "t": 1796877315723
+  },
+  "9940344414": {
+   "n": "🚘 Driver Test",
+   "c": "(unknown)",
+   "t": 1796877240566
+  },
   "10081194651": {
    "n": "Pickaxe Tycoon ⛏️",
    "c": "Popular Marketplace",
    "t": 1796876704758
   },
+  "10082634290": {
+   "n": "BBQ It",
+   "c": "Stackwork Studios: BBQ",
+   "t": 1796877255075
+  },
   "10097037814": {
    "n": "Would You Rather: Avatar Tower 👚",
    "c": "8 Inc",
    "t": 1796876807790
+  },
+  "10111742174": {
+   "n": "[UPD!] Defend ur base with anime",
+   "c": "One Billion Six Seven",
+   "t": 1796877323264
   },
   "10138977250": {
    "n": "Become a Billionaire 💸",
@@ -138,6 +188,21 @@
    "c": "soulwarsloser2",
    "t": 1796876785763
   },
+  "10452740285": {
+   "n": "Build a Gun Army",
+   "c": "Weapon Williamson",
+   "t": 1796877260669
+  },
+  "10583333097": {
+   "n": "🦈 Slime Out Fish",
+   "c": "Slime Out Fish",
+   "t": 1796877300591
+  },
+  "10592694097": {
+   "n": "[UPD 7] Build a PC",
+   "c": "and Collect Rare Parts",
+   "t": 1796877297366
+  },
   "10593720957": {
    "n": "[XMAS 🎄] Phonk Clicker 🎵",
    "c": "Phonk Devs",
@@ -158,10 +223,20 @@
    "c": "ProtoStudio",
    "t": 1796876725576
   },
+  "10756011174": {
+   "n": "[❄] Search For The Needle",
+   "c": "Garage Games",
+   "t": 1796877293615
+  },
   "10759337137": {
    "n": "[🎄Event]  Last Stop",
    "c": "The Hidden Route",
    "t": 1796876834776
+  },
+  "10759534802": {
+   "n": "[❄️] Roll Army to Fight!",
+   "c": "START=WAR",
+   "t": 1796877294533
   },
   "10759802709": {
    "n": "Drop Balls for Baddies",
@@ -223,6 +298,11 @@
    "c": "WE Interactive",
    "t": 1796877192627
   },
+  "10765572238": {
+   "n": "💅 Baddie Bounces ",
+   "c": "I WILL SUCCEED!!!! NOTHING WILL STOP ME!!!",
+   "t": 1796877301324
+  },
   "10765625118": {
    "n": "THE CONE ",
    "c": "• DELTA •",
@@ -258,10 +338,30 @@
    "c": "Hype Interactive",
    "t": 1796876815112
   },
+  "10768082964": {
+   "n": "Crack Verity",
+   "c": "Did I Axe",
+   "t": 1796877282369
+  },
   "10768266283": {
    "n": "[⌛10 DAYS!] Fearless Contract ",
    "c": "e4e5cat clan",
    "t": 1796876821700
+  },
+  "10768385990": {
+   "n": "[🛡️] +1 Sword Vs Platforms",
+   "c": "100ccu bro",
+   "t": 1796877285258
+  },
+  "10768476566": {
+   "n": "DRIVE: Highway",
+   "c": "Cinnamon Cars",
+   "t": 1796877265529
+  },
+  "10768565603": {
+   "n": "Get Your Driver's License!",
+   "c": "Time Will Pass",
+   "t": 1796877280812
   },
   "10768652372": {
    "n": "[🔔XMAS] GloryBound ",
@@ -272,6 +372,16 @@
    "n": "Rally Panic! [1-2 PLAYER]",
    "c": "nonlethal studios",
    "t": 1796876838952
+  },
+  "10769150930": {
+   "n": "[⏱️] FNaF World BATTLES",
+   "c": "MultiGame Studios",
+   "t": 1796877298182
+  },
+  "10769411520": {
+   "n": "[UPD IMAGES] AFK Sorting",
+   "c": "Sorting Studios!",
+   "t": 1796877283971
   },
   "10769630190": {
    "n": "Create Swords!",
@@ -323,6 +433,11 @@
    "c": "Retro Sports Studios",
    "t": 1796876899869
   },
+  "10770915307": {
+   "n": "[🧠] Ball Knowledge",
+   "c": "Gray Games Official",
+   "t": 1796877256279
+  },
   "10771159260": {
    "n": "[🎄] Dig Deep ⛏️ [UNLIMITED]",
    "c": "Hypr Games",
@@ -353,6 +468,16 @@
    "c": "Marvin's Cars",
    "t": 1796876916290
   },
+  "10772716677": {
+   "n": "Ant Wars [🦟WASPS]",
+   "c": "Christopher Stuff",
+   "t": 1796877242925
+  },
+  "10772942575": {
+   "n": "[🌍W5] +1 Jutsu Evolution",
+   "c": "Jutsu Master",
+   "t": 1796877292125
+  },
   "10773059991": {
    "n": "Clean The Bugs 🐜",
    "c": "Retro Library",
@@ -363,10 +488,20 @@
    "c": "Meli Gaming",
    "t": 1796876957876
   },
+  "10773092464": {
+   "n": "[💎 GEM] Unscrew Every Screw",
+   "c": "Omochi Guild",
+   "t": 1796877276916
+  },
   "10773150670": {
    "n": "Realistic Hunting",
    "c": "It's the Principle",
    "t": 1796876961517
+  },
+  "10773153238": {
+   "n": "[🎄] One Tower: Idle Defense",
+   "c": "Zyno.",
+   "t": 1796877311694
   },
   "10773167150": {
    "n": "[🎁] evil crawling things",
@@ -388,10 +523,35 @@
    "c": "Voxel Front",
    "t": 1796876955482
   },
+  "10773487349": {
+   "n": "[🐜] Ant Evolution",
+   "c": "tiny ants to big ants",
+   "t": 1796877274554
+  },
+  "10773582045": {
+   "n": "(Isle 3!) CUPHEAD Fight!",
+   "c": "Sunny_Verified",
+   "t": 1796877268371
+  },
   "10773616048": {
    "n": "Throw Food For Baddies",
    "c": "Collect Rare Baddies",
    "t": 1796876964911
+  },
+  "10773618503": {
+   "n": "Hyper Realistic Ragdoll",
+   "c": "Emo Playworks",
+   "t": 1796877321600
+  },
+  "10773836632": {
+   "n": "[🎄] Guess the rarest word 🦐 ",
+   "c": "Visual Selection",
+   "t": 1796877302922
+  },
+  "10773837893": {
+   "n": "Play Chess!",
+   "c": "Chess Community",
+   "t": 1796877279871
   },
   "10773907070": {
    "n": "RoChess!",
@@ -403,15 +563,30 @@
    "c": "funcflow",
    "t": 1796876972847
   },
+  "10774026186": {
+   "n": " [🌎W3] Multiply Your Army!",
+   "c": "6 or 7 figures",
+   "t": 1796877319791
+  },
   "10774254581": {
    "n": "[🚇] Find The Anomaly",
    "c": "Rick X Coda",
    "t": 1796876970664
   },
+  "10774390879": {
+   "n": "[⚔️] Roll Knights to Fight",
+   "c": "Knighty Knight",
+   "t": 1796877296563
+  },
   "10774393358": {
    "n": "[🧟] OUTBREAK",
    "c": "so realistic",
    "t": 1796876976880
+  },
+  "10774725421": {
+   "n": "🌎 In This World",
+   "c": "In This Group...",
+   "t": 1796877291138
   },
   "10774753641": {
    "n": "Silent Killer Simulator",
@@ -473,6 +648,16 @@
    "c": "Best Games Only",
    "t": 1796877019738
   },
+  "10776356450": {
+   "n": "🎄 Steal a Furry!",
+   "c": "pink soft paws",
+   "t": 1796877287975
+  },
+  "10776367736": {
+   "n": "[🚁] Create a Convoy",
+   "c": "Zone Division",
+   "t": 1796877263954
+  },
   "10776505075": {
    "n": "Build an AI",
    "c": "dog go brrrrr",
@@ -482,6 +667,11 @@
    "n": "Hammer Million Nails 🔩",
    "c": "Milion Eksera",
    "t": 1796877032644
+  },
+  "10776692342": {
+   "n": "Snipe For Animals",
+   "c": "Marde Studios",
+   "t": 1796877310507
   },
   "10777088942": {
    "n": "[UPD] Pixel Heroes",
@@ -522,6 +712,11 @@
    "n": "Jupiter Incident: 2011",
    "c": "Motor64D Games",
    "t": 1796877054314
+  },
+  "10779943427": {
+   "n": "Collect the Cargo ",
+   "c": "1K+ CCU Games",
+   "t": 1796877317642
   },
   "10781459498": {
    "n": "Basic Fighting Arena",
