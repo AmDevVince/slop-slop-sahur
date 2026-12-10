@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T05:29:19.559Z",
- "count": 320,
+ "updated": "2026-12-10T05:33:00.125Z",
+ "count": 322,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -342,6 +342,11 @@
    "n": "Deep Fishing🎣",
    "c": "LazyGames.",
    "t": 1796877492116
+  },
+  "10539231095": {
+   "n": "Band Rivals [Rhythm]",
+   "c": "Crashbox",
+   "t": 1796880773808
   },
   "10571722689": {
    "n": "[UPD 5] Mog or Die",
@@ -1517,6 +1522,11 @@
    "n": "[🏂] Ride a Snowboard!",
    "c": "6767676741414141BBR",
    "t": 1796880551301
+  },
+  "10781884518": {
+   "n": "Don't Explode the Lab",
+   "c": "TheOnlyGlitchChick",
+   "t": 1796880775733
   },
   "10781918005": {
    "n": "Punch for Secret Animals",
