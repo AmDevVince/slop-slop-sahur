@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-10T05:20:37.730Z",
- "count": 281,
+ "updated": "2026-12-10T05:20:51.558Z",
+ "count": 283,
  "games": {
   "20587584": {
    "n": "[ SUPER OIL ] The Conquerors 3",
@@ -1313,6 +1313,11 @@
    "c": "Studio 812",
    "t": 1796877751269
   },
+  "10778522021": {
+   "n": "Candy for Animals",
+   "c": "monuturus0607",
+   "t": 1796880043623
+  },
   "10778750266": {
    "n": "Jupiter Incident: 2011",
    "c": "Motor64D Games",
@@ -1347,6 +1352,11 @@
    "n": "Groundbreak [Build, Rent & Flip]",
    "c": "RLGOD1226",
    "t": 1796878186555
+  },
+  "10780493935": {
+   "n": "Flick for animals",
+   "c": "Flick them all",
+   "t": 1796880046727
   },
   "10781459498": {
    "n": "Basic Fighting Arena",
