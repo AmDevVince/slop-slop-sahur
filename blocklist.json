@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T01:03:09.868Z",
- "count": 609,
+ "updated": "2026-12-11T01:03:29.188Z",
+ "count": 610,
  "games": {
   "1426962": {
    "n": "Apocalypse Rising ",
@@ -707,6 +707,11 @@
    "n": "Poly Loot⚔️",
    "c": "Poly Loot",
    "t": 1796950316759
+  },
+  "10554595042": {
+   "n": "Survive Obesity",
+   "c": "martinek153",
+   "t": 1796951004987
   },
   "10561352230": {
    "n": "[🌎W3] +1 Drain Water Per Click",
