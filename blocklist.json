@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T01:01:36.026Z",
- "count": 607,
+ "updated": "2026-12-11T01:01:51.220Z",
+ "count": 608,
  "games": {
   "1426962": {
    "n": "Apocalypse Rising ",
@@ -57,6 +57,11 @@
    "n": "Korblox & Headless Hangout",
    "c": "KH Hangout",
    "t": 1796882723913
+  },
+  "2308115211": {
+   "n": "StockRise: Stock Simulator",
+   "c": "StockRise",
+   "t": 1796950907022
   },
   "2652888345": {
    "n": "Avatar Simulator",
