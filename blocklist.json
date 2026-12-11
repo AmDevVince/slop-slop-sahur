@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T00:52:30.321Z",
- "count": 587,
+ "updated": "2026-12-11T00:53:18.479Z",
+ "count": 588,
  "games": {
   "1426962": {
    "n": "Apocalypse Rising ",
@@ -2212,6 +2212,11 @@
    "n": "[XMAS 🎅🏼] Mallard Creek",
    "c": "OpenRange Games",
    "t": 1796882757545
+  },
+  "10776929529": {
+   "n": "Voxel Battle",
+   "c": "Jacallantine",
+   "t": 1796950393251
   },
   "10776969215": {
    "n": "Climb Scary Santa Tower",
