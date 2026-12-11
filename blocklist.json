@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T00:02:35.212Z",
- "count": 535,
+ "updated": "2026-12-11T00:02:46.540Z",
+ "count": 536,
  "games": {
   "1426962": {
    "n": "Apocalypse Rising ",
@@ -542,6 +542,11 @@
    "n": "🛍️ Avatar Catalog",
    "c": "RETAIL THERAPY.",
    "t": 1796883173023
+  },
+  "10299262219": {
+   "n": "Spin For Free!",
+   "c": "P2W Games Studio",
+   "t": 1796947362271
   },
   "10309128556": {
    "n": "HELLHOLE [🧟‍♂️]",
