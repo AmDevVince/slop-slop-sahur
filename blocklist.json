@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T00:31:28.373Z",
- "count": 564,
+ "updated": "2026-12-11T00:31:43.437Z",
+ "count": 568,
  "games": {
   "1426962": {
    "n": "Apocalypse Rising ",
@@ -2103,6 +2103,11 @@
    "c": "TESTS ARE FUN CORP",
    "t": 1796882477139
   },
+  "10776500117": {
+   "n": "My Town: Life Sim [ALPHA]",
+   "c": "Mol x Turning Tables",
+   "t": 1796949090839
+  },
   "10776505075": {
    "n": "Build an AI",
    "c": "dog go brrrrr",
@@ -2268,6 +2273,11 @@
    "c": "JinJi Company",
    "t": 1796883094887
   },
+  "10777522599": {
+   "n": "Ragdoll MMA Club 🥊",
+   "c": "HurricaneRR_307",
+   "t": 1796949094744
+  },
   "10777546554": {
    "n": "[SEASON 1] Killstreak FFA",
    "c": "MoonriseStudio",
@@ -2307,6 +2317,11 @@
    "n": "Cross Country 🚗 [Road Trip]",
    "c": "Albie's Arcade",
    "t": 1796883098102
+  },
+  "10778025805": {
+   "n": "[ONE BLOCK] Cubeyard Minigames",
+   "c": "Cubeyard",
+   "t": 1796949096744
   },
   "10778047194": {
    "n": "[🌍W12] +1 Age Evolution",
@@ -2437,6 +2452,11 @@
    "n": "[🎄 XMAS] Pixel 2D Anime Tower Defense",
    "c": "AzMane123",
    "t": 1796880800177
+  },
+  "10779609311": {
+   "n": "Advanced Engine Simulator",
+   "c": "puels",
+   "t": 1796949098172
   },
   "10779646061": {
    "n": "+1 Hashira Evolution",
