@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T01:00:57.644Z",
- "count": 600,
+ "updated": "2026-12-11T01:01:10.716Z",
+ "count": 603,
  "games": {
   "1426962": {
    "n": "Apocalypse Rising ",
@@ -87,6 +87,11 @@
    "n": "IQ Test 🧠",
    "c": "Cranky Games",
    "t": 1796877383246
+  },
+  "4582358979": {
+   "n": "[🎄] Arm Wrestle Simulator",
+   "c": "Kubo Games",
+   "t": 1796950866506
   },
   "4778845442": {
    "n": "[🎄XMAS] Toilet Tower Defense",
@@ -1583,6 +1588,11 @@
    "c": "Hide & Block",
    "t": 1796883234799
   },
+  "10772779256": {
+   "n": "Horror Disaster Survival",
+   "c": "DUNKING T-REX",
+   "t": 1796950860029
+  },
   "10772837460": {
    "n": "Ultimate Timebomb",
    "c": "BMade Studios",
@@ -1782,6 +1792,11 @@
    "n": "[⛳] Golf For Animals",
    "c": "funcflow",
    "t": 1796876972847
+  },
+  "10773908876": {
+   "n": "Conquer the Galaxy",
+   "c": "studio 175",
+   "t": 1796950860984
   },
   "10773971368": {
    "n": "[💈] Barber Empire ",
