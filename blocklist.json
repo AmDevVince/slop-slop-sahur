@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T00:52:01.102Z",
- "count": 582,
+ "updated": "2026-12-11T00:52:10.375Z",
+ "count": 583,
  "games": {
   "1426962": {
    "n": "Apocalypse Rising ",
@@ -2567,6 +2567,11 @@
    "n": "Throw Anime For Mutations",
    "c": "Yaxor20",
    "t": 1796950269204
+  },
+  "10780179867": {
+   "n": "Mine or Die",
+   "c": "Vibed Games",
+   "t": 1796950326131
   },
   "10780211795": {
    "n": "Close Enough",
