@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T00:50:44.426Z",
- "count": 572,
+ "updated": "2026-12-11T00:50:52.787Z",
+ "count": 574,
  "games": {
   "1426962": {
    "n": "Apocalypse Rising ",
@@ -1283,6 +1283,11 @@
    "c": "11 R$ Productions",
    "t": 1796882892793
   },
+  "10770316160": {
+   "n": "[1.0] Battle Bugs 🐜",
+   "c": "NerdAnnihilator96",
+   "t": 1796950244890
+  },
   "10770324613": {
    "n": "[🦃] Merge and Mine!",
    "c": "Very Fun Repeatable Games",
@@ -1752,6 +1757,11 @@
    "n": "[🎄 CHRISTMAS] Raise a Baby 🍼 Family RP",
    "c": "lj_dude",
    "t": 1796882744526
+  },
+  "10774125872": {
+   "n": "Survive A Zombie Outbreak",
+   "c": "Owiminator",
+   "t": 1796950248450
   },
   "10774138833": {
    "n": "(CHRISTMAS🎅) Build A Mogger!",
