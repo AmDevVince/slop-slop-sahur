@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T00:03:41.408Z",
- "count": 547,
+ "updated": "2026-12-11T00:04:07.175Z",
+ "count": 549,
  "games": {
   "1426962": {
    "n": "Apocalypse Rising ",
@@ -1368,6 +1368,11 @@
    "c": "zenixiope",
    "t": 1796877374032
   },
+  "10771328092": {
+   "n": "Walls 🏹 [new!]",
+   "c": "Hook Inc",
+   "t": 1796947441805
+  },
   "10771509918": {
    "n": "[📅ADVENT] Egg Farm Simulator [MODDED]",
    "c": "EFSR",
@@ -1382,6 +1387,11 @@
    "n": "Violent Office (RELEASE)",
    "c": "Violent Office",
    "t": 1796887161699
+  },
+  "10771642171": {
+   "n": "[🎄] Scratch It!",
+   "c": "AkihiroJett",
+   "t": 1796947442944
   },
   "10771812063": {
    "n": "[UPDATE 5! 🎁] Gacha Pack RNG",
