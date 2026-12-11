@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T00:31:43.437Z",
- "count": 568,
+ "updated": "2026-12-11T00:32:31.355Z",
+ "count": 569,
  "games": {
   "1426962": {
    "n": "Apocalypse Rising ",
@@ -1617,6 +1617,11 @@
    "n": "Hubris: Roguelike",
    "c": "EvsFTW",
    "t": 1796880198848
+  },
+  "10773421099": {
+   "n": "[🎄UPD2] Frat Tycoon ",
+   "c": "SpherixBlue",
+   "t": 1796949146793
   },
   "10773446249": {
    "n": "[❄️WINTER] TOO MANY ZOMBIES!",
