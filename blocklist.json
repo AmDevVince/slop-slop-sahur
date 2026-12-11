@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T01:02:29.208Z",
- "count": 608,
+ "updated": "2026-12-11T01:03:09.868Z",
+ "count": 609,
  "games": {
   "1426962": {
    "n": "Apocalypse Rising ",
@@ -87,6 +87,11 @@
    "n": "🐯Endangered World",
    "c": "Playduo Studio",
    "t": 1796950848490
+  },
+  "4145952225": {
+   "n": "CodeCombat Worlds [Lua Coding RPG]",
+   "c": "CodeCombat",
+   "t": 1796950985298
   },
   "4165164803": {
    "n": "Clip It 😂🎬👗",
