@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-11T01:00:22.771Z",
+ "updated": "2026-12-11T01:00:32.596Z",
  "count": 594,
  "games": {
   "1426962": {
@@ -2975,6 +2975,20 @@
   }
  },
  "replacements": {
+  "245662005": {
+   "n": "Jailbreak ⛓️‍💥",
+   "c": "Badimo",
+   "p": "606849621",
+   "i": "https://tr.rbxcdn.com/180DAY-8a931afe9c23e277a90beb0cdc912bd2/768/432/Image/Jpeg/noFilter",
+   "t": 1796950823379
+  },
+  "372226183": {
+   "n": "🦃Flee the Facility🍁",
+   "c": "A.W. Apps",
+   "p": "893973440",
+   "i": "https://tr.rbxcdn.com/180DAY-6fc09cab42dbe83edb7f9d8192adb8a2/768/432/Image/Jpeg/noFilter",
+   "t": 1796950825103
+  },
   "10775238060": {
    "n": "HELMETCAM ",
    "c": "Aquila Group",
