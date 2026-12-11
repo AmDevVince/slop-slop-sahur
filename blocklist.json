@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T01:01:10.716Z",
- "count": 603,
+ "updated": "2026-12-11T01:01:24.020Z",
+ "count": 605,
  "games": {
   "1426962": {
    "n": "Apocalypse Rising ",
@@ -98,6 +98,11 @@
    "c": "Telanthric Development",
    "t": 1796878184231
   },
+  "4795326392": {
+   "n": "[EVENT] Pull a Sword",
+   "c": "xFrozen Obbys",
+   "t": 1796950873839
+  },
   "4960950398": {
    "n": "Ice Fishing Simulator 🐟",
    "c": "WildGuest Games",
@@ -187,6 +192,11 @@
    "n": "[ZANY ZANY] Trend City RP 🎶",
    "c": "OofMayy Studios",
    "t": 1796882934078
+  },
+  "7474367816": {
+   "n": "[🗽NEW WORLD] Climb and Jump Tower 🗼",
+   "c": "Climbing World",
+   "t": 1796950879811
   },
   "7529591378": {
    "n": "[ALPHA] Practical Basketball",
