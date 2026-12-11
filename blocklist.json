@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T00:30:49.608Z",
- "count": 559,
+ "updated": "2026-12-11T00:30:54.282Z",
+ "count": 560,
  "games": {
   "1426962": {
    "n": "Apocalypse Rising ",
@@ -2517,6 +2517,11 @@
    "n": "[🎄] Run a Diner!",
    "c": "This Might Be Fun",
    "t": 1796881897150
+  },
+  "10780711395": {
+   "n": "Snipe For Anime",
+   "c": "Evolve Interactive Games",
+   "t": 1796949050078
   },
   "10780737382": {
    "n": "Drop an Egg into Abyss",
