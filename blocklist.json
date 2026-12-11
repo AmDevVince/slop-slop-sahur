@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T00:03:07.872Z",
- "count": 540,
+ "updated": "2026-12-11T00:03:13.036Z",
+ "count": 541,
  "games": {
   "1426962": {
    "n": "Apocalypse Rising ",
@@ -1097,6 +1097,11 @@
    "n": "[⏱️] FNaF World BATTLES",
    "c": "MultiGame Studios",
    "t": 1796877298182
+  },
+  "10769160756": {
+   "n": "[PLUS] Build a Tower Defense 🏰 ",
+   "c": "Risky Games Community",
+   "t": 1796947388708
   },
   "10769225661": {
    "n": "[NEW🌍] Rule The Globe!",
