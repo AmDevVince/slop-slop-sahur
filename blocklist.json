@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T00:51:13.745Z",
- "count": 580,
+ "updated": "2026-12-11T00:51:22.347Z",
+ "count": 581,
  "games": {
   "1426962": {
    "n": "Apocalypse Rising ",
@@ -2887,6 +2887,11 @@
    "n": "Tire Launch",
    "c": "Kr1Kall",
    "t": 1796882504377
+  },
+  "10783606531": {
+   "n": "Pay To Win",
+   "c": "KL Games!",
+   "t": 1796950278093
   },
   "77649408247578": {
    "n": "Dungeon Quest Reborn",
