@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T00:30:37.994Z",
- "count": 558,
+ "updated": "2026-12-11T00:30:49.608Z",
+ "count": 559,
  "games": {
   "1426962": {
    "n": "Apocalypse Rising ",
@@ -2427,6 +2427,11 @@
    "n": "[🎄 XMAS] Pixel 2D Anime Tower Defense",
    "c": "AzMane123",
    "t": 1796880800177
+  },
+  "10779646061": {
+   "n": "+1 Hashira Evolution",
+   "c": "Blazeblade Studios",
+   "t": 1796949045339
   },
   "10779648201": {
    "n": "Battlestation: Room Planner",
