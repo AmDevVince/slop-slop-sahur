@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T00:03:23.620Z",
- "count": 546,
+ "updated": "2026-12-11T00:03:41.408Z",
+ "count": 547,
  "games": {
   "1426962": {
    "n": "Apocalypse Rising ",
@@ -1262,6 +1262,11 @@
    "n": "[🦃] Merge and Mine!",
    "c": "Very Fun Repeatable Games",
    "t": 1796877067757
+  },
+  "10770358913": {
+   "n": "Israel Tycoon",
+   "c": "Wav_studio",
+   "t": 1796947416734
   },
   "10770404227": {
    "n": "[🎄] Escape Prison with a Toothpick",
