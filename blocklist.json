@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T00:51:22.347Z",
- "count": 581,
+ "updated": "2026-12-11T00:52:01.102Z",
+ "count": 582,
  "games": {
   "1426962": {
    "n": "Apocalypse Rising ",
@@ -647,6 +647,11 @@
    "n": "Band Rivals [Rhythm]",
    "c": "Crashbox",
    "t": 1796880773808
+  },
+  "10541331578": {
+   "n": "Poly Loot⚔️",
+   "c": "Poly Loot",
+   "t": 1796950316759
   },
   "10561352230": {
    "n": "[🌎W3] +1 Drain Water Per Click",
