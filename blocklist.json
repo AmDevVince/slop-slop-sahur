@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T00:30:54.282Z",
- "count": 560,
+ "updated": "2026-12-11T00:31:08.832Z",
+ "count": 563,
  "games": {
   "1426962": {
    "n": "Apocalypse Rising ",
@@ -77,6 +77,11 @@
    "n": "[🎄XMAS] Toilet Tower Defense",
    "c": "Telanthric Development",
    "t": 1796878184231
+  },
+  "4960950398": {
+   "n": "Ice Fishing Simulator 🐟",
+   "c": "WildGuest Games",
+   "t": 1796949064611
   },
   "4983034985": {
    "n": "Conquer The World WW2 [⚓Navy ]",
@@ -2647,6 +2652,16 @@
    "n": "Headbutt the Tree for Animals",
    "c": "Ryoshi Studio",
    "t": 1796877519421
+  },
+  "10781975779": {
+   "n": "🔥 Thaw a Beast!",
+   "c": "womenliker256",
+   "t": 1796949060701
+  },
+  "10781990316": {
+   "n": "From Nothing: Singularity Incremental",
+   "c": "MaiyaUnkind",
+   "t": 1796949061768
   },
   "10781999011": {
    "n": "HOLDOUT: Zombie Survival Shooter",
