@@ -1,7 +1,7 @@
 {
  "version": 1,
- "updated": "2026-12-11T00:52:24.526Z",
- "count": 586,
+ "updated": "2026-12-11T00:52:30.321Z",
+ "count": 587,
  "games": {
   "1426962": {
    "n": "Apocalypse Rising ",
@@ -2837,6 +2837,11 @@
    "n": "Puck Showdown 🏒",
    "c": "Altfosholawd",
    "t": 1796880214905
+  },
+  "10782605964": {
+   "n": "[UPDATE] CRUNCHYARD",
+   "c": "ZachAttack1236234",
+   "t": 1796950345564
   },
   "10782611818": {
    "n": "[🍌] Evolve a Monkey ",
